@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF to Image Converter</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+    <h2>Converting PDF to Image...</h2>
+    <canvas id="pdf-canvas"></canvas>
+    <br>
+    <button id="download" style="display:none;">Download Diploma Image</button>
+
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+        const url = './images/MBADiploma.pdf';
+        
+        pdfjsLib.getDocument(url).promise.then(pdf => {
+            pdf.getPage(1).then(page => {
+                const scale = 2;
+                const viewport = page.getViewport({ scale: scale });
+                
+                const canvas = document.getElementById('pdf-canvas');
+                const context = canvas.getContext('2d');
+                canvas.height = viewport.height;
+                canvas.width = viewport.width;
+                
+                page.render({
+                    canvasContext: context,
+                    viewport: viewport
+                }).promise.then(() => {
+                    const downloadBtn = document.getElementById('download');
+                    downloadBtn.style.display = 'block';
+                    
+                    downloadBtn.onclick = () => {
+                        canvas.toBlob(blob => {
+                            const url = URL.createObjectURL(blob);
+                            const a = document.createElement('a');
+                            a.href = url;
+                            a.download = 'mba-diploma.jpg';
+                            a.click();
+                        }, 'image/jpeg', 0.95);
+                    };
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

@@ -1,157 +1,693 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="icon" href="./images/favicon.jpg">
-    <title>Ayala's Taxes and Bookkeeping LLC</title>
-</head>
-<body>
-    <nav class="navbar" role="navigation" aria-label="Main Navigation">
-        <div class="navbar-flex container">
-           <div class="main-menu-items">
-                <ul class="main-menu-list">
-                    <li>
-                        <a href="/">Home</a>
-                    </li>
-                    <li>
-                        <a href="/">Taxes</a>
-                    </li>
-                    <li>
-                        <a href="#/">Bookkeeping</a>
-                    </li>
-                    <li>
-                        <a href="/">About Us</a>
-                    </li>
-                    <li>
-                        <a href="./prices.html">Prices</a>
-                    </li>
-                    <li>
-                        <a href="contact.html">Contact</a>
-                    </li>
-                    <li>
-                        <a href="https://www.facebook.com/" target="www.facebook.com" aria-label="Follow Us On Facebook">
-                            <i class="fa-brands fa-facebook"></i>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-            
-            <!-- mobile menu -->
-             <div class="mobile-menu">
-                <!-- hamburger button -->
-                 <div class="mobile-menu-toggle" role="button" aria-expanded="false" aria-controls="mobile-menu-items" aria-label="Open Mobile Menu" tabindex="0">
-                    <i class="fas fa-bars fa-2x"> M E N U</i>
-                 </div>
-                 <!-- mobile Menu Items-->
-                 <div id="mobile-menu-items" class="mobile-menu-items">
-                    <ul class="mobile-menu-list">
-                        <li>
-                            <a href="/">Home</a>
-                        </li>
-                        <li>
-                            <a href="/">Taxes</a>
-                        </li>
-                        <li>
-                            <a href="/">Bookkeeping</a>
-                        </li>
-                        <li>
-                            <a href="/">About Us</a>
-                        </li>
-                        <li>
-                            <a href="/prices.html">Prices</a>
-                        </li>
-                        <li>
-                            <a href="contact.html">Contact</a>
-                        </li>
-                        <li>
-                          <a href="https://www.facebook.com/" target="_blank" aria-label="Follow Us On Facebook">
-                              <i class="fa-brands fa-facebook"></i>
-                          </a>
-                        </li>
-                    </ul>
-                </div>
-             </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>
+      Contact Ayala's Taxes | Professional Tax Services in North Port, FL | Free
+      Consultation
+    </title>
+    <meta
+      name="description"
+      content="Contact Ayala's Taxes and Bookkeeping for expert tax services in North Port, Venice, Port Charlotte, Englewood & Punta Gorda FL. Free consultation available. Call (845) 428-0025 today."
+    />
+    <meta
+      name="keywords"
+      content="contact tax preparer North Port FL, tax services Venice FL, bookkeeping Port Charlotte, tax consultation North Port, tax advisor near me"
+    />
+    <meta name="geo.region" content="US-FL" />
+    <meta name="geo.placename" content="North Port" />
+
+    <!-- Open Graph Tags -->
+    <meta
+      property="og:title"
+      content="Contact Ayala's Taxes - North Port, FL Tax Services"
+    />
+    <meta
+      property="og:description"
+      content="Get your free consultation today. Professional tax preparation and bookkeeping services in Southwest Florida."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" href="./images/favicon.jpg" />
+
+    <style>
+      /* Page-specific styles */
+      .page-hero {
+        padding: 8rem 0 4rem;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--primary-dark) 100%
+        );
+        color: white;
+        text-align: center;
+        margin-top: 73px;
+      }
+
+      .page-hero h1 {
+        color: white;
+        margin-bottom: 1rem;
+      }
+
+      .page-hero p {
+        font-size: 1.25rem;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .contact-section {
+        padding: 5rem 0;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4rem;
+        align-items: start;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .contact-info h2 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+      }
+
+      .contact-info > p {
+        color: var(--text-secondary);
+        margin-bottom: 2rem;
+        line-height: 1.7;
+      }
+
+      .contact-methods {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      .contact-method {
+        grid-column: span 2;
+      }
+
+      .contact-method:nth-child(4) {
+        grid-column: 2 / span 2;
+      }
+
+      .contact-method:nth-child(5) {
+        grid-column: 4 / span 2;
+      }
+
+      .contact-method {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+        padding: 2rem 1.5rem;
+        background: var(--bg-secondary);
+        border-radius: 0.75rem;
+        transition: var(--transition);
+      }
+
+      .contact-method:hover {
+        background: var(--bg-accent);
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-md);
+      }
+
+      .method-icon {
+        width: 60px;
+        height: 60px;
+        background: rgba(220, 38, 38, 0.1);
+        color: var(--primary-color);
+        border-radius: 0.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        flex-shrink: 0;
+      }
+
+      @keyframes bounce {
+        0%, 20%, 50%, 80%, 100% {
+          transform: scale(1);
+        }
+        40% {
+          transform: scale(1.1);
+        }
+        60% {
+          transform: scale(1.05);
+        }
+      }
+
+      .bounce-text {
+        display: inline-block;
+        animation: bounce 2s infinite;
+      }
+
+      .method-content h3 {
+        color: var(--text-primary);
+        font-size: 1.125rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .method-content a,
+      .method-content p {
+        color: var(--text-secondary);
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+
+      .method-content a:hover {
+        color: var(--primary-color);
+      }
+
+      .location-note {
+        font-size: 0.875rem !important;
+        font-style: italic;
+      }
+
+      .service-area-note {
+        padding: 1.5rem;
+        background: var(--bg-accent);
+        border-left: 4px solid var(--primary-color);
+        border-radius: 0.5rem;
+      }
+
+      .service-area-note h3 {
+        color: var(--text-primary);
+        font-size: 1.125rem;
+        margin-bottom: 0.75rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .service-area-note i {
+        color: var(--primary-color);
+      }
+
+      .service-area-note p {
+        margin: 0;
+      }
+
+      .map-section {
+        padding: 5rem 0;
+        background: var(--bg-secondary);
+      }
+
+      .map-header {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 3rem;
+      }
+
+      .map-header h2 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+      }
+
+      .map-header p {
+        color: var(--text-secondary);
+        font-size: 1.125rem;
+      }
+
+      .map-wrapper {
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: var(--shadow-xl);
+      }
+
+      .map-wrapper iframe {
+        width: 100%;
+        height: 450px;
+        border: none;
+      }
+
+      .faq-section {
+        padding: 5rem 0;
+      }
+
+      .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+      }
+
+      .faq-item {
+        padding: 2rem;
+        background: var(--bg-secondary);
+        border-radius: 0.75rem;
+        transition: var(--transition);
+      }
+
+      .faq-item:hover {
+        background: var(--bg-accent);
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-md);
+      }
+
+      .faq-item h3 {
+        color: var(--text-primary);
+        font-size: 1.125rem;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: start;
+        gap: 0.75rem;
+      }
+
+      .faq-item i {
+        color: var(--primary-color);
+        margin-top: 0.25rem;
+      }
+
+      .faq-item p {
+        margin: 0;
+      }
+
+      @media (max-width: 992px) {
+        .contact-methods {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .contact-method {
+          grid-column: span 1;
+        }
+
+        .contact-method:nth-child(4),
+        .contact-method:nth-child(5) {
+          grid-column: span 1;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .page-hero {
+          padding: 6rem 0 3rem;
+        }
+
+        .contact-section,
+        .map-section,
+        .faq-section {
+          padding: 3rem 0;
+        }
+
+        .contact-methods {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-method {
+          grid-column: span 1;
+        }
+
+        .contact-method:nth-child(4),
+        .contact-method:nth-child(5) {
+          grid-column: span 1;
+        }
+
+        .faq-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="nav-brand">
+            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <span class="location-badge">North Port, FL</span>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
+            </li>
+          </ul>
+
+          <a href="./index.html" class="logo">
+            <img
+              src="./images/ayalas-logo.svg"
+              alt="Ayala's Taxes and Bookkeeping LLC Logo"
+              class="logo-image"
+            />
+          </a>
+
+          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+            <i class="fas fa-bars"></i>
+          </button>
         </div>
+      </div>
     </nav>
-    <header class="hero">
-        <div class="container hero-flex">
-            <div class="hero-content">
-                <h1>Contact Us </h1>
-                <p>
-                  Contact us for a quick free consultation or information about our services. Waiting to hear from you. Thank You and God Bless.
-                </p>
-                
-        <svg
-        class="frame-decoration"
-        data-name="Layer 2"
-        xmlns="http://www.w3.org/2000/svg"
-        preserveAspectRatio="none"
-        viewBox="0 0 1920 192.275"
-      >
-        <defs>
-          <style>
-            .cls-1 {
-              fill: #ffffff;
-            }
-          </style>
-        </defs>
-        <title>frame-decoration</title>
-        <path
-          class="cls-1"
-          d="M0,158.755s63.9,52.163,179.472,50.736c121.494-1.5,185.839-49.738,305.984-49.733,109.21,0,181.491,51.733,300.537,50.233,123.941-1.562,225.214-50.126,390.43-50.374,123.821-.185,353.982,58.374,458.976,56.373,217.907-4.153,284.6-57.236,284.6-57.236V351.03H0V158.755Z"
-          transform="translate(0 -158.755)"
-        />
-      </svg>
-    </header>
-        
-         <section class="contact-form section">
-            <div class="container-sm">
 
-                <form
-                action="https://formspree.io/f/mzzbyklr"
-                method="POST"
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <button class="mobile-close" aria-label="Close mobile menu">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Get Your Free Consultation</h1>
+        <p>
+          Call, text, or email us today! We're here to serve North Port, Venice,
+          Port Charlotte, Englewood, and Punta Gorda, Florida.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2>Let's Get Started</h2>
+            <p>
+              Ready to simplify your taxes? Contact us today for a quick, free
+              consultation via call, text, or email. We're here to answer your
+              questions and help you with all your tax and bookkeeping needs in
+              Southwest Florida.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="method-content">
+                  <h3>Call Us Anytime</h3>
+                  <a href="tel:845-428-0025">(845) 428-0025</a>
+                  <a href="tel:941-273-6177">(941) 273-6177</a>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-comment-dots"></i>
+                </div>
+                <div class="method-content">
+                  <h3>Text Us</h3>
+                  <a href="sms:845-428-0025">(845) 428-0025</a>
+                  <p
+                    style="
+                      color: var(--primary-color);
+                      font-weight: 700;
+                      margin-top: 0.5rem;
+                    "
+                  >
+                    Preferred Method of Contact
+                  </p>
+                  <p style="color: var(--secondary-color); font-weight: 600" class="bounce-text">
+                    Texting encouraged! Quick and convenient.
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="method-content">
+                  <h3>Email Us</h3>
+                  <a href="mailto:ayalastaxes@hotmail.com"
+                    >ayalastaxes@hotmail.com</a
+                  >
+                  <p>We'll respond within 1 business day</p>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="method-content">
+                  <h3>Our Location</h3>
+                  <p>North Port, Florida 34288</p>
+                  <p class="location-note">
+                    Remote services available nationwide. In-person visits for
+                    North Port area residents.
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="method-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="method-content">
+                  <h3>Business Hours</h3>
+                  <p>Every Day: 9:00 AM - 9:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-area-note">
+              <h3><i class="fas fa-location-arrow"></i> Service Areas</h3>
+              <p>
+                All services available to clients in North Port, Venice, Port
+                Charlotte, Englewood, Punta Gorda, and surrounding Southwest
+                Florida communities (in-person or remote). All services also
+                available remotely to clients throughout the United States.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="container">
+        <div class="map-header">
+          <h2>Find Us in North Port, Florida</h2>
+          <p>
+            We're a remote-first company based in North Port. If you live in the
+            North Port, Venice, Port Charlotte, Englewood, or Punta Gorda area,
+            we can come to you for in-person consultations.
+          </p>
+        </div>
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d80402.91360916037!2d-82.22275165347267!3d27.051003151153793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1736446587966!5m2!1sen!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map of North Port, Florida and surrounding service areas"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Common questions about our tax services in Southwest Florida</p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>
+              <i class="fas fa-question-circle"></i> Do you offer in-person
+              services?
+            </h3>
+            <p>
+              Yes! While we're a remote-first company, we offer in-person visits
+              for clients in the North Port, Venice, Port Charlotte, Englewood,
+              and Punta Gorda areas. We can come to you for your convenience.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <i class="fas fa-question-circle"></i> How does the remote service
+              work?
+            </h3>
+            <p>
+              We use secure systems for document exchange and electronic
+              signatures. You can upload your documents securely, and we'll
+              handle everything online. No need to visit an office or wait in a
+              waiting room.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <i class="fas fa-question-circle"></i> What's included in the free
+              consultation?
+            </h3>
+            <p>
+              During your free consultation, we'll discuss your tax situation,
+              answer your questions, and provide you with a clear quote for our
+              services. No obligation, no pressure.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <i class="fas fa-question-circle"></i> Do you work with clients
+              outside Florida?
+            </h3>
+            <p>
+              Yes! While we're based in North Port, Florida, we can handle tax
+              returns for clients anywhere in the United States through our
+              remote services.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Get Started?</h2>
+          <p>
+            Schedule your free consultation today and experience stress-free tax
+            services.
+          </p>
+          <div class="cta-buttons">
+            <a href="tel:845-428-0025" class="btn btn-primary btn-lg">
+              <i class="fas fa-phone"></i> Call Now
+            </a>
+            <a href="./prices.html" class="btn btn-outline btn-lg">
+              <i class="fas fa-tag"></i> View Pricing
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <img
+                src="./images/ayalas-logo.svg"
+                alt="Ayala's Taxes and Bookkeeping LLC Logo"
+                class="footer-logo-image"
+              />
+            </div>
+            <p>
+              Professional tax preparation and bookkeeping services for North
+              Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
+              Services also available nationwide remotely.
+            </p>
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Facebook"
               >
-                    <input type="text" name="name" placeholder="Name">
-                    <input type="tel" name="phone" placeholder="Phone">
-                    <input type="email" name="email" placeholder="Email">
-                    <textarea name="message" placeholder="Message"></textarea>
-                    <button type="submit" class="btn">Send Message</button>
-                </form>
+                <i class="fab fa-facebook"></i>
+              </a>
             </div>
-         </section>
+          </div>
 
-         <!-- Location -->
-          <section class="location section">
-            <div class="container-sm">
-                <h2>Office Location</h2>
-                <p>
-                    We are a remote company, but if you live in the North Port/Venice/Port Charlotte/Englewood/Punta Gorda area, we might be able to come to you.
-                </p>
-                <div class="map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d80402.91360916037!2d-82.22275165347267!3d27.051003151153793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1736446587966!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                  </div>
-            </div>
-          </section>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./services.html">Services</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./prices.html">Pricing</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
 
-            <!-- footer -->
-            <footer class="footer">
-                <div class="container footer-flex">
-                    <ul class="footer-links">
-                      <li>David Ayala Irizarry</li>
-                      <li>North Port, Florida 34288</li>
-                      <li>Email - ayalastaxes@hotmail.com</li>
-                      <li>Phone Number - 845-428-0025</li>
-                      <li>Phone Number - 941-273-6177</li>
-                    </ul>
-                    <p>&copy; Ayala's Taxes and Bookkeeping LLC. All rights reserved</p>
-                  </div>
-            </footer>
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="./services.html">Tax Preparation</a></li>
+              <li><a href="./services.html">Small Business Taxes</a></li>
+              <li><a href="./services.html">Tax Planning</a></li>
+              <li><a href="./services.html">Bookkeeping</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+              <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> North Port, FL 34288
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:845-428-0025">(845) 428-0025</a>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:941-273-6177">(941) 273-6177</a>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:ayalastaxes@hotmail.com"
+                  >ayalastaxes@hotmail.com</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+          </p>
+          <p class="service-areas-text">
+            Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
+            Gorda, and surrounding Southwest Florida communities
+          </p>
+        </div>
+      </div>
+    </footer>
+
     <script src="./js/script.js"></script>
-</body>
+  </body>
 </html>

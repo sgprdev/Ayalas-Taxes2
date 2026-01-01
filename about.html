@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>
+      About David Ayala-Irizarry | Master's in Accounting | North Port Tax
+      Professional | Ayala's Taxes
+    </title>
+    <meta
+      name="description"
+      content="Meet David Ayala-Irizarry, owner of Ayala's Taxes and Bookkeeping LLC in North Port, FL. Master's in Accounting from SUNY New Paltz. 11+ years tax experience serving Venice, Port Charlotte, Englewood & Punta Gorda."
+    />
+    <meta
+      name="keywords"
+      content="David Ayala-Irizarry, tax preparer North Port FL, accountant Venice FL, CPA North Port, family owned tax business Florida, Master's in Accounting"
+    />
+    <meta name="geo.region" content="US-FL" />
+    <meta name="geo.placename" content="North Port" />
+
+    <!-- Open Graph Tags -->
+    <meta
+      property="og:title"
+      content="About Ayala's Taxes - North Port, FL Tax Professional"
+    />
+    <meta
+      property="og:description"
+      content="Family-owned tax and bookkeeping business serving Southwest Florida since 2018. Expert, personalized service."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" href="./images/favicon.jpg" />
+
+    <style>
+      .page-hero {
+        padding: 8rem 0 4rem;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--primary-dark) 100%
+        );
+        color: white;
+        text-align: center;
+        margin-top: 73px;
+      }
+
+      .page-hero h1 {
+        color: white;
+        margin-bottom: 1rem;
+      }
+
+      .page-hero p {
+        font-size: 1.25rem;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .about {
+        padding: 5rem 0;
+      }
+
+      .company-values {
+        padding: 5rem 0;
+        background: var(--bg-secondary);
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+
+      .about .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      @media (max-width: 992px) {
+        .about .values-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .value-card {
+        background: white;
+        padding: 2.5rem;
+        border-radius: 1rem;
+        text-align: center;
+        box-shadow: var(--shadow-md);
+        transition: var(--transition);
+      }
+
+      .value-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .value-icon {
+        width: 120px;
+        height: 120px;
+        background: var(--bg-accent);
+        color: var(--primary-color);
+        border-radius: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        margin: 0 auto 1.5rem;
+        overflow: hidden;
+      }
+
+      .value-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .value-card h3 {
+        color: var(--text-primary);
+        margin-bottom: 1rem;
+      }
+
+      .value-card p {
+        margin: 0;
+        line-height: 1.7;
+      }
+
+      .timeline {
+        padding: 5rem 0;
+      }
+
+      .timeline-container {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .timeline-item {
+        display: flex;
+        gap: 2rem;
+        margin-bottom: 3rem;
+        position: relative;
+      }
+
+      .timeline-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .timeline-year {
+        flex-shrink: 0;
+        width: 120px;
+        text-align: right;
+      }
+
+      .timeline-year .year {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary-color);
+      }
+
+      .timeline-content {
+        flex: 1;
+        padding: 2rem;
+        background: var(--bg-secondary);
+        border-radius: 1rem;
+        border-left: 4px solid var(--primary-color);
+      }
+
+      .timeline-content h3 {
+        color: var(--text-primary);
+        margin-bottom: 0.75rem;
+      }
+
+      .timeline-content p {
+        margin: 0;
+      }
+
+      @media (max-width: 768px) {
+        .page-hero {
+          padding: 6rem 0 3rem;
+        }
+
+        .about,
+        .company-values,
+        .timeline {
+          padding: 3rem 0;
+        }
+
+        .about .values-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .timeline-item {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        .timeline-year {
+          width: 100%;
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="nav-brand">
+            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <span class="location-badge">North Port, FL</span>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
+            </li>
+          </ul>
+
+          <a href="./index.html" class="logo">
+            <img
+              src="./images/ayalas-logo.svg"
+              alt="Ayala's Taxes and Bookkeeping LLC Logo"
+              class="logo-image"
+            />
+          </a>
+
+          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <button class="mobile-close" aria-label="Close mobile menu">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>About Ayala's Taxes & Bookkeeping</h1>
+        <p>
+          Your trusted, family-owned tax and bookkeeping partner serving North
+          Port and Southwest Florida since 2018.
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-image">
+            <img
+              src="./images/megrad.jpg"
+              alt="David Ayala-Irizarry, Owner of Ayala's Taxes and Bookkeeping LLC in North Port Florida"
+            />
+            <img
+              src="./images/Diploma.png"
+              alt="MBA in Accounting Diploma from SUNY New Paltz"
+              style="margin-top: 2rem; width: 100%; border: 3px solid #333; border-radius: 1rem; box-shadow: var(--shadow-lg);"
+            />
+          </div>
+
+          <div class="about-text">
+            <span class="label">Meet the Owner</span>
+            <h2>David Ayala-Irizarry</h2>
+            <p class="subtitle">
+              Bringing 10+ years of professional tax expertise to North Port,
+              Florida
+            </p>
+
+            <div class="credentials">
+              <div class="credential">
+                <i class="fas fa-graduation-cap"></i>
+                <span
+                  >MBA in Accounting - SUNY New Paltz (AACSB Accredited)</span
+                >
+              </div>
+              <div class="credential">
+                <i class="fas fa-award"></i>
+                <span>Dean's List - GPA 3.69 (MBA) | 3.55 (BS)</span>
+              </div>
+              <div class="credential">
+                <i class="fas fa-briefcase"></i>
+                <span>10 Years Tax & Accounting Experience</span>
+              </div>
+              <div class="credential">
+                <i class="fas fa-certificate"></i>
+                <span>Bachelor of Science in Accounting - SUNY New Paltz</span>
+              </div>
+            </div>
+
+            <p>
+              David brings a decade of professional tax and accounting
+              experience to the Southwest Florida community. He holds an MBA in
+              Accounting and a Bachelor of Science in Accounting from SUNY New
+              Paltz (AACSB International accredited), graduating with Dean's
+              List honors for both degrees.
+            </p>
+
+            <p>
+              Since 2014, David has prepared hundreds of individual and business
+              tax returns, gaining extensive hands-on experience working at CPA
+              firms and accounting firms in New York. His expertise includes
+              individual tax preparation, small business profit and loss
+              analysis, rental property taxation, bookkeeping, payroll
+              processing and reporting, sales tax compliance, bank
+              reconciliation, and tax planning strategies.
+            </p>
+
+            <p>
+              David is proficient in various bookkeeping and tax preparation
+              software and accounting systems. His experience includes working
+              with clients year-round on tax preparation, maintaining monthly
+              books including payroll and journal entries, preparing 1099s and
+              W-2s, and providing comprehensive tax planning advice. In 2018, he
+              founded Ayala's Taxes and Bookkeeping LLC, and in 2021 relocated
+              to North Port, Florida to serve the Southwest Florida community.
+            </p>
+
+            <p>
+              David's approach combines technical expertise with a genuine
+              commitment to helping clients navigate the complexities of tax
+              preparation and financial planning. He personally meets with
+              clients to understand their unique situations, analyzes their
+              financial information thoroughly, and provides clear explanations
+              of results and strategies to minimize tax liability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Story Timeline -->
+    <section class="timeline">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">Our Journey</span>
+          <h2>Our Story</h2>
+          <p>
+            From education to entrepreneurship, building a trusted tax service
+            in Southwest Florida
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-item">
+            <div class="timeline-year">
+              <div class="year">2014-2016</div>
+            </div>
+            <div class="timeline-content">
+              <h3>Started Career & Bachelor's Degree</h3>
+              <p>
+                Began career in tax preparation and accounting in 2014, working
+                seasonally at a CPA firm. Completed Bachelor of Science in
+                Accounting from SUNY New Paltz (AACSB accredited) in 2016 with
+                Dean's List honors (GPA 3.55).
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">
+              <div class="year">2017-2019</div>
+            </div>
+            <div class="timeline-content">
+              <h3>CPA Firm Experience & MBA</h3>
+              <p>
+                Worked as Staff Accountant at a CPA firm in New York, preparing
+                individual and business tax returns, managing bookkeeping,
+                payroll, and sales tax compliance. Earned MBA in Accounting from
+                SUNY New Paltz in 2019 with Dean's List honors (GPA 3.69).
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">
+              <div class="year">2018</div>
+            </div>
+            <div class="timeline-content">
+              <h3>Ayala's Taxes Founded</h3>
+              <p>
+                Founded Ayala's Taxes and Bookkeeping LLC with a mission to
+                provide personalized, professional tax and bookkeeping services
+                to individuals and small businesses.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">
+              <div class="year">2021</div>
+            </div>
+            <div class="timeline-content">
+              <h3>Relocated to Florida</h3>
+              <p>
+                Moved to North Port, Florida and expanded Ayala's Taxes and
+                Bookkeeping LLC to serve the Southwest Florida community.
+                Continued providing comprehensive tax preparation, bookkeeping,
+                and tax planning services year-round.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">
+              <div class="year">Currently</div>
+            </div>
+            <div class="timeline-content">
+              <h3>Growing & Serving</h3>
+              <p>
+                Continuing to serve individuals and businesses throughout North
+                Port, Venice, Port Charlotte, Englewood, Punta Gorda, and
+                clients nationwide with expert tax preparation, bookkeeping, and
+                consulting services.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Values -->
+    <section class="company-values">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">Our Values</span>
+          <h2>What We Stand For</h2>
+          <p>
+            The principles that guide our work and relationships with clients
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">
+              <img
+                src="./images/pexels-mikhail-nilov-6964352.jpg"
+                alt="Trust and Integrity"
+              />
+            </div>
+            <h3>Trust & Integrity</h3>
+            <p>
+              We build lasting relationships based on honesty, transparency, and
+              ethical practices. Your financial information is always handled
+              with the utmost confidentiality.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <img
+                src="./images/manager-8405057_1280.jpg"
+                alt="Personalized Service"
+              />
+            </div>
+            <h3>Personalized Service</h3>
+            <p>
+              Every client is unique. We take the time to understand your
+              specific situation and provide tailored solutions that meet your
+              individual needs.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <img
+                src="./images/Bookkeeping-1.jpg"
+                alt="Professional Excellence"
+              />
+            </div>
+            <h3>Professional Excellence</h3>
+            <p>
+              We stay current with tax laws and accounting practices to provide
+              you with the most accurate, up-to-date advice and service.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <img
+                src="./images/pexels-cottonbro-5920940.jpg"
+                alt="Community Focus"
+              />
+            </div>
+            <h3>Community Focus</h3>
+            <p>
+              As a local, family-owned business, we're committed to serving our
+              North Port and Southwest Florida community with care and
+              dedication.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Company Section -->
+    <section class="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">Our Company</span>
+          <h2>Ayala's Taxes and Bookkeeping LLC</h2>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto">
+          <div
+            style="
+              padding: 2.5rem;
+              background: var(--bg-accent);
+              border-left: 4px solid var(--primary-color);
+              border-radius: 1rem;
+              margin-bottom: 2rem;
+            "
+          >
+            <p>
+              Ayala's Taxes and Bookkeeping LLC is a family-owned, remote-first
+              company proudly serving Southwest Florida since 2018. We help
+              individuals and small businesses manage their taxes and
+              bookkeeping with confidence.
+            </p>
+
+            <p>
+              Our secure, convenient remote model eliminates office visits while
+              offering in-person consultations for local North Port area clients
+              who prefer face-to-face meetings. This flexible approach allows us
+              to serve clients throughout the United States while maintaining
+              strong roots in the Southwest Florida community.
+            </p>
+          </div>
+
+          <div class="why-grid" style="margin-top: 3rem">
+            <div class="why-item">
+              <div class="why-icon">
+                <i class="fas fa-home"></i>
+              </div>
+              <div>
+                <h4>Remote & In-Person Options</h4>
+                <p>
+                  All services available remotely to clients anywhere in the
+                  United States. In-person visits available for North Port,
+                  Venice, Port Charlotte, Englewood, and Punta Gorda area
+                  residents and businesses.
+                </p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <div>
+                <h4>Secure Document Management</h4>
+                <p>
+                  We use secure, encrypted systems for all document exchanges
+                  and electronic signatures. Your sensitive financial
+                  information is protected with bank-level security.
+                </p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-icon">
+                <i class="fas fa-comments"></i>
+              </div>
+              <div>
+                <h4>Free Initial Consultation</h4>
+                <p>
+                  Every new client relationship starts with a free consultation.
+                  We'll discuss your needs, answer your questions, and provide a
+                  clear quote before beginning any work.
+                </p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div>
+                <h4>Easy Communication</h4>
+                <p>
+                  Reach us easily by call, text, or email. We encourage texting
+                  for quick questions! You work directly with David for
+                  consistent, personalized attention from start to finish.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Work Together?</h2>
+          <p>
+            Experience the difference of working with a local, family-owned tax
+            professional who truly cares about your success.
+          </p>
+          <div class="cta-buttons">
+            <a href="./contact.html" class="btn btn-primary btn-lg">
+              <i class="fas fa-calendar-check"></i>
+              Get Free Consultation
+            </a>
+            <a href="./services.html" class="btn btn-outline btn-lg">
+              <i class="fas fa-list"></i>
+              View Our Services
+            </a>
+          </div>
+          <div class="cta-contact">
+            <a href="tel:845-428-0025">
+              <i class="fas fa-phone"></i> Call or Text: (845) 428-0025
+            </a>
+            <span class="divider">|</span>
+            <a href="tel:941-273-6177">
+              <i class="fas fa-phone"></i> (941) 273-6177
+            </a>
+            <span class="divider">|</span>
+            <a href="mailto:ayalastaxes@hotmail.com">
+              <i class="fas fa-envelope"></i> ayalastaxes@hotmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <img
+                src="./images/ayalas-logo.svg"
+                alt="Ayala's Taxes and Bookkeeping LLC Logo"
+                class="footer-logo-image"
+              />
+            </div>
+            <p>
+              Professional tax preparation and bookkeeping services for North
+              Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
+              Services also available nationwide remotely.
+            </p>
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Facebook"
+              >
+                <i class="fab fa-facebook"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./services.html">Services</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./prices.html">Pricing</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="./services.html">Tax Preparation</a></li>
+              <li><a href="./services.html">Small Business Taxes</a></li>
+              <li><a href="./services.html">Tax Planning</a></li>
+              <li><a href="./services.html">Bookkeeping</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+              <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> North Port, FL 34288
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:845-428-0025">(845) 428-0025</a>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:941-273-6177">(941) 273-6177</a>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:ayalastaxes@hotmail.com"
+                  >ayalastaxes@hotmail.com</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+          </p>
+          <p class="service-areas-text">
+            Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
+            Gorda, and surrounding Southwest Florida communities
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>

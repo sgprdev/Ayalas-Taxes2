@@ -1,186 +1,688 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="icon" href="./images/favicon.jpg">
-    <title>Ayalas Taxes and Bookkeeping LLC</title>
-</head>
-<body>
-    <nav class="navbar" role="navigation" aria-label="Main Navigation">
-        <div class="navbar-flex container">
-            <div class="main-menu-items">
-                <ul class="main-menu-list">
-                    <li>
-                        <a href="/">Home</a>
-                    </li>
-                    <li>
-                        <a href="/">Taxes</a>
-                    </li>
-                    <li>
-                        <a href="/">Bookkeeping</a>
-                    </li>
-                    <li>
-                        <a href="/">About Us</a>
-                    </li>
-                    <li>
-                        <a href="#prices">Prices</a>
-                    </li>
-                    <li>
-                        <a href="contact.html">Contact</a>
-                    </li>
-                    <li>
-                        <a href="https://www.facebook.com/" target="_blank" aria-label="Follow Us On Facebook">
-                            <i class="fa-brands fa-facebook"></i>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-            
-            <!-- mobile menu -->
-             <div class="mobile-menu">
-                <!-- hamburger button -->
-                 <div class="mobile-menu-toggle" role="button" aria-expanded="false" aria-controls="mobile-menu-items" aria-label="Open Mobile Menu" tabindex="0">
-                    <i class="fas fa-bars fa-2x"> M E N U</i>
-                 </div>
-                 <!-- mobile Menu Items-->
-                 <div id="mobile-menu-items" class="mobile-menu-items">
-                    <ul class="mobile-menu-list">
-                        <li>
-                            <a href="/">Home</a>
-                        </li>
-                        <li>
-                            <a href="/">Taxes</a>
-                        </li>
-                        <li>
-                            <a href="/">Bookkeeping</a>
-                        </li>
-                        <li>
-                            <a href="/">About Us</a>
-                        </li>
-                        <li>
-                            <a href="#prices">Prices</a>
-                        </li>
-                        <li>
-                            <a href="contact.html">Contact</a>
-                        </li>
-                        <li>
-                          <a href="https://www.facebook.com/" target="_blank" aria-label="Follow Us On Facebook">
-                              <i class="fa-brands fa-facebook"></i>
-                          </a>
-                      </li>
-                    </ul>
-                </div>
-             </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>
+      Tax Preparation Pricing North Port FL | Affordable Tax Services | Ayala's
+      Taxes
+    </title>
+    <meta
+      name="description"
+      content="Transparent pricing for tax preparation and bookkeeping services in North Port, Venice, Port Charlotte FL. Tax returns from $50. Free consultation. No hidden fees. Call (941) 273-6177."
+    />
+    <meta
+      name="keywords"
+      content="tax preparation prices North Port FL, affordable tax services Venice FL, bookkeeping rates Port Charlotte, tax return cost North Port, CPA fees Florida"
+    />
+    <meta name="geo.region" content="US-FL" />
+    <meta name="geo.placename" content="North Port" />
+
+    <!-- Open Graph Tags -->
+    <meta
+      property="og:title"
+      content="Tax Preparation Pricing - Ayala's Taxes North Port, FL"
+    />
+    <meta
+      property="og:description"
+      content="Transparent, affordable pricing for tax preparation and bookkeeping services in Southwest Florida. Free consultation available."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" href="./images/favicon.jpg" />
+
+    <style>
+      /* Page-specific styles */
+      .page-hero {
+        padding: 8rem 0 4rem;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--primary-dark) 100%
+        );
+        color: white;
+        text-align: center;
+        margin-top: 73px;
+      }
+
+      .page-hero h1 {
+        color: white;
+        margin-bottom: 1rem;
+      }
+
+      .page-hero p {
+        font-size: 1.25rem;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .guarantee-banner {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 0.75rem;
+        max-width: 800px;
+        margin: 2rem auto 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .guarantee-banner i {
+        font-size: 2rem;
+        color: var(--secondary-color);
+      }
+
+      .guarantee-text {
+        text-align: left;
+      }
+
+      .guarantee-text strong {
+        display: block;
+        font-size: 1.125rem;
+        color: var(--text-primary);
+        margin-bottom: 0.25rem;
+      }
+
+      .guarantee-text span {
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+      }
+
+      .pricing-section {
+        padding: 5rem 0;
+      }
+
+      .pricing-grid {
+        display: grid;
+        gap: 2rem;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .price-card {
+        background: white;
+        border-radius: 1rem;
+        box-shadow: var(--shadow-lg);
+        overflow: hidden;
+        transition: var(--transition);
+      }
+
+      .price-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-xl);
+      }
+
+      .price-card-header {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--primary-dark) 100%
+        );
+        color: white;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      .price-card-header h3 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: white;
+      }
+
+      .price-card-header p {
+        color: rgba(255, 255, 255, 0.9);
+        margin: 0;
+        font-size: 0.9375rem;
+      }
+
+      .price-card-body {
+        padding: 2rem;
+      }
+
+      .price-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .price-item:last-child {
+        border-bottom: none;
+      }
+
+      .price-item-name {
+        flex: 1;
+        color: var(--text-primary);
+        font-weight: 500;
+      }
+
+      .price-item-cost {
+        font-weight: 700;
+        color: var(--primary-color);
+        font-size: 1.125rem;
+        white-space: nowrap;
+        margin-left: 1rem;
+      }
+
+      .price-note {
+        margin-top: 1rem;
+        padding: 1rem;
+        background: var(--bg-accent);
+        border-radius: 0.5rem;
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+        line-height: 1.6;
+      }
+
+      .disclosure-card {
+        background: var(--bg-accent);
+        border-left: 4px solid var(--accent-color);
+        padding: 2rem;
+        border-radius: 0.75rem;
+      }
+
+      .disclosure-card h3 {
+        color: var(--text-primary);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .disclosure-card i {
+        color: var(--accent-color);
+      }
+
+      .disclosure-card p {
+        margin: 0;
+        line-height: 1.7;
+      }
+
+      .value-props {
+        padding: 5rem 0;
+        background: var(--bg-secondary);
+      }
+
+      .value-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+      }
+
+      .value-item {
+        text-align: center;
+        padding: 2rem;
+        background: white;
+        border-radius: 0.75rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .value-icon {
+        width: 120px;
+        height: 120px;
+        background: var(--bg-accent);
+        color: var(--primary-color);
+        border-radius: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        margin: 0 auto 1rem;
+        overflow: hidden;
+      }
+
+      .value-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .value-item h4 {
+        color: var(--text-primary);
+        margin-bottom: 0.75rem;
+      }
+
+      .value-item p {
+        margin: 0;
+        font-size: 0.9375rem;
+      }
+
+      @media (max-width: 768px) {
+        .page-hero {
+          padding: 6rem 0 3rem;
+        }
+
+        .guarantee-banner {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .guarantee-text {
+          text-align: center;
+        }
+
+        .pricing-section,
+        .value-props {
+          padding: 3rem 0;
+        }
+
+        .price-card-body {
+          padding: 1.5rem;
+        }
+
+        .price-item {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.5rem;
+        }
+
+        .price-item-cost {
+          margin-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="nav-brand">
+            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <span class="location-badge">North Port, FL</span>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
+            </li>
+          </ul>
+
+          <a href="./index.html" class="logo">
+            <img
+              src="./images/ayalas-logo.svg"
+              alt="Ayala's Taxes and Bookkeeping LLC Logo"
+              class="logo-image"
+            />
+          </a>
+
+          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+            <i class="fas fa-bars"></i>
+          </button>
         </div>
+      </div>
     </nav>
-    <header class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="section-header">
-                    <div><br></div>
-                    <h2>Prices</h2>
-                    <div class="heading-border"></div>
-                    <p>
-                        OUR INITIAL CONSULTATION IS <strong>FREE</strong>. YOU WILL <strong>KNOW YOUR INVOICE AMOUNT</strong> BEFORE WE BEGIN OUR SERVICES. 
-                    </p>
-                </div>
-            
-        <svg
-        class="frame-decoration"
-        data-name="Layer 2"
-        xmlns="http://www.w3.org/2000/svg"
-        preserveAspectRatio="none"
-        viewBox="0 0 1920 192.275"
-      >
-        <defs>
-          <style>
-            .cls-1 {
-              fill: #ffffff;
-            }
-          </style>
-        </defs>
-        <title>frame-decoration</title>
-        <path
-          class="cls-1"
-          d="M0,158.755s63.9,52.163,179.472,50.736c121.494-1.5,185.839-49.738,305.984-49.733,109.21,0,181.491,51.733,300.537,50.233,123.941-1.562,225.214-50.126,390.43-50.374,123.821-.185,353.982,58.374,458.976,56.373,217.907-4.153,284.6-57.236,284.6-57.236V351.03H0V158.755Z"
-          transform="translate(0 -158.755)"
-        />
-      </svg>
-    </header>
-    <section class="summary">
-        <div class="container">
-            
-            <div class="section-lists">
-                <div class="list">
-                    <div class="list-header">Regular Tax Return</div>
-                    <div class="list-item">
-                        Tax Return $125 
-                    </div>
-                    <div class="list-item">
-                        Tax Return for High School Taxpayers - $50 
-                    </div>
-                    <div class="list-item">
-                        Tax Return for College Taxpayers (17-23 years old only) - $75 
-                    </div>
-                    <div class="list-item">
-                        Tax Return for a single taxpayer with one W-2 only - $75 
-                    </div>
-                    <div class="list-item">
-                        Investment Statements (Composit Statements) $25 - Extra Fee
-                    </div>
-                    <div class="list-item">
-                        K-1 - $50 - Extra Fee
-                    </div>
-                    <div class="list-item">
-                        Crypto Currency Statements - $50 - $100 Extra Fee <br>It depends how long it takes to enter. Crypto Currency statements must be entered in detail so they can take a long time.
-                    </div>
-                </div>
-                <div class="list">
-                    <div class="list-header">Small Business and Rental Tax Portions</div>
-                    <div class="list-item">
-                      Small business portion - $50 per business
-                    </div>
-                    <div class="list-item">
-                      Rental Portion - $25 per rental unit
-                    </div>
-                  </div>
-        
-                  <div class="list">
-                    <div class="list-header">Bookkeeping</div>
-                    <div class="list-item">
-                      Bookkeeping is $40 per hour
-                    </div>
-                  <div class="list">
-                    <div class="list-header">Consultation, Tax Planning, or Advice</div>
-                    <div class="list-item">
-                      Consultation or Advice - Free for our clients - $50 per hour for non-clients
-                    </div>
-                  <div class="list">
-                    <div class="list-header">Disclosure</div>
-                    <div class="list-item">
-                      Prices can increase or decrease depending on the difficulty of the return. For example, if more documents are given after the initial consultation, then the price might increase. Or if a document was not needed the price might increase.
-                    </div>
-            </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <button class="mobile-close" aria-label="Close mobile menu">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Transparent, Affordable Pricing</h1>
+        <p>
+          No hidden fees. No surprises. Just honest, upfront pricing for quality
+          tax services in North Port and Southwest Florida.
+        </p>
+
+        <div class="guarantee-banner">
+          <i class="fas fa-shield-check"></i>
+          <div class="guarantee-text">
+            <strong>Free Initial Consultation</strong>
+            <span
+              >You'll know your exact invoice amount before we begin any
+              work</span
+            >
+          </div>
         </div>
-       </section>
-       <footer class="footer">
-        <div class="container footer-flex">
-    <ul class="footer-links">
-      <li>David Ayala Irizarry</li>
-      <li>North Port, Florida 34288</li>
-      <li>Email - ayalastaxes@hotmail.com</li>
-      <li>Phone Number - 845-428-0025</li>
-      <li>Phone Number - 941-273-6177</li>
-    </ul>
-    <p>&copy; Ayala's Taxes and Bookkeeping LLC. All rights reserved</p>
-  </div>
-      </footer>
-<script src="./js/script.js"></script>
-</body>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+      <div class="container">
+        <div class="pricing-grid">
+          <!-- Individual Tax Returns -->
+          <div class="price-card">
+            <div class="price-card-header">
+              <h3>Individual Tax Returns</h3>
+              <p>Professional tax preparation for individuals and families</p>
+            </div>
+            <div class="price-card-body">
+              <div class="price-item">
+                <span class="price-item-name">Standard Tax Return</span>
+                <span class="price-item-cost">$125</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name"
+                  >Single Taxpayer with One W-2 Only</span
+                >
+                <span class="price-item-cost">$75</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name"
+                  >College Taxpayers (Ages 17-23)</span
+                >
+                <span class="price-item-cost">$75</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name">High School Students</span>
+                <span class="price-item-cost">$50</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Forms -->
+          <div class="price-card">
+            <div class="price-card-header">
+              <h3>Additional Forms & Documents</h3>
+              <p>Extra fees for specialized tax forms</p>
+            </div>
+            <div class="price-card-body">
+              <div class="price-item">
+                <span class="price-item-name"
+                  >Investment Statements (Composite Statements)</span
+                >
+                <span class="price-item-cost">$25</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name">K-1 Forms</span>
+                <span class="price-item-cost">$50</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name">Cryptocurrency Statements</span>
+                <span class="price-item-cost">$50 - $100</span>
+              </div>
+              <div class="price-note">
+                <strong>Note on Crypto:</strong> Cryptocurrency statements must
+                be entered in detail, which can be time-consuming. Pricing
+                depends on complexity and time required.
+              </div>
+            </div>
+          </div>
+
+          <!-- Business & Rental -->
+          <div class="price-card">
+            <div class="price-card-header">
+              <h3>Small Business & Rental Properties</h3>
+              <p>Tax services for business owners and landlords</p>
+            </div>
+            <div class="price-card-body">
+              <div class="price-item">
+                <span class="price-item-name">Small Business Tax Portion</span>
+                <span class="price-item-cost">$50 per business</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name">Rental Property Portion</span>
+                <span class="price-item-cost">$25 per unit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bookkeeping & Consulting -->
+          <div class="price-card">
+            <div class="price-card-header">
+              <h3>Bookkeeping & Consulting</h3>
+              <p>Ongoing support for your financial needs</p>
+            </div>
+            <div class="price-card-body">
+              <div class="price-item">
+                <span class="price-item-name">Bookkeeping Services</span>
+                <span class="price-item-cost">$40/hour</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name"
+                  >Consultation for Existing Clients</span
+                >
+                <span class="price-item-cost">Free</span>
+              </div>
+              <div class="price-item">
+                <span class="price-item-name"
+                  >Consultation for Non-Clients</span
+                >
+                <span class="price-item-cost">$50/hour</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Disclosure -->
+          <div class="disclosure-card">
+            <h3><i class="fas fa-info-circle"></i> Important Disclosure</h3>
+            <p>
+              Prices may increase or decrease depending on the complexity of
+              your tax return. For example, if additional documents are provided
+              after the initial consultation, the price might increase.
+              Conversely, if a document isn't needed, the price may decrease.
+              We'll always discuss any pricing changes with you before
+              proceeding.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Props -->
+    <section class="value-props">
+      <div class="container">
+        <div class="section-header">
+          <span class="label">Why Choose Us</span>
+          <h2>More Value for Your Money</h2>
+          <p>
+            Get professional tax services with personal attention at honest
+            prices
+          </p>
+        </div>
+
+        <div class="value-grid">
+          <div class="value-item">
+            <div class="value-icon">
+              <img
+                src="./images/pexels-n-voitkevich-6863323.jpg"
+                alt="Free Consultation"
+              />
+            </div>
+            <h4>Free Consultation</h4>
+            <p>
+              Discuss your needs and get a clear quote before any commitment
+            </p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <img
+                src="./images/pexels-karola-g-7680380.jpg"
+                alt="No Hidden Fees"
+              />
+            </div>
+            <h4>No Hidden Fees</h4>
+            <p>Transparent pricing with no surprises or hidden charges</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <img src="./images/megrad.jpg" alt="Expert Service" />
+            </div>
+            <h4>Expert Service</h4>
+            <p>Master's degree in Accounting with 11+ years of experience</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <img
+                src="./images/manager-8405057_1280.jpg"
+                alt="Personalized Support"
+              />
+            </div>
+            <h4>Personalized Support</h4>
+            <p>Work directly with the owner for attentive, friendly service</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Get Started?</h2>
+          <p>
+            Schedule your free consultation to discuss your tax needs and get a
+            personalized quote.
+          </p>
+          <div class="cta-buttons">
+            <a href="./contact.html" class="btn btn-primary btn-lg">
+              <i class="fas fa-calendar-check"></i>
+              Get Free Consultation
+            </a>
+            <a href="tel:845-428-0025" class="btn btn-outline btn-lg">
+              <i class="fas fa-phone"></i>
+              Call or Text: (845) 428-0025
+            </a>
+          </div>
+          <div class="cta-contact">
+            <a href="tel:845-428-0025">
+              <i class="fas fa-phone"></i> Call or Text: (845) 428-0025
+            </a>
+            <span class="divider">|</span>
+            <a href="tel:941-273-6177">
+              <i class="fas fa-phone"></i> (941) 273-6177
+            </a>
+            <span class="divider">|</span>
+            <a href="mailto:ayalastaxes@hotmail.com">
+              <i class="fas fa-envelope"></i> ayalastaxes@hotmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col">
+            <div class="footer-logo">
+              <img
+                src="./images/ayalas-logo.svg"
+                alt="Ayala's Taxes and Bookkeeping LLC Logo"
+                class="footer-logo-image"
+              />
+            </div>
+            <p>
+              Professional tax preparation and bookkeeping services for North
+              Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
+              Services also available nationwide remotely.
+            </p>
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Facebook"
+              >
+                <i class="fab fa-facebook"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./services.html">Services</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./prices.html">Pricing</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="./services.html">Tax Preparation</a></li>
+              <li><a href="./services.html">Small Business Taxes</a></li>
+              <li><a href="./services.html">Tax Planning</a></li>
+              <li><a href="./services.html">Bookkeeping</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+              <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> North Port, FL 34288
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:845-428-0025">(845) 428-0025</a>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:941-273-6177">(941) 273-6177</a>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:ayalastaxes@hotmail.com"
+                  >ayalastaxes@hotmail.com</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+          </p>
+          <p class="service-areas-text">
+            Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
+            Gorda, and surrounding Southwest Florida communities
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
 </html>
