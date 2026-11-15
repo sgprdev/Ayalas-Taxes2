@@ -11,7 +11,7 @@
     </title>
     <meta
       name="description"
-      content="Meet David Ayala-Irizarry, owner of Ayala's Taxes and Bookkeeping LLC in North Port, FL. Master's in Accounting from SUNY New Paltz. 11+ years tax experience serving Venice, Port Charlotte, Englewood & Punta Gorda."
+      content="Meet David Ayala-Irizarry, owner of Ayala's Taxes and Bookkeeping LLC in North Port, FL. Master's in Accounting from SUNY New Paltz. Tax experience since 2014, serving Venice, Port Charlotte, Englewood & Punta Gorda."
     />
     <meta
       name="keywords"
@@ -54,7 +54,7 @@
 
     <style>
       .page-hero {
-        padding: 8rem 0 4rem;
+        padding: 4rem 0 2rem;
         background: linear-gradient(
           135deg,
           var(--primary-color) 0%,
@@ -62,7 +62,7 @@
         );
         color: white;
         text-align: center;
-        margin-top: 73px;
+        margin-top: var(--navbar-height, 140px);
       }
 
       .page-hero h1 {
@@ -88,19 +88,9 @@
 
       .values-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-template-columns: repeat(2, 1fr);
         gap: 2rem;
         margin-top: 3rem;
-      }
-
-      .about .values-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-
-      @media (max-width: 992px) {
-        .about .values-grid {
-          grid-template-columns: repeat(2, 1fr);
-        }
       }
 
       .value-card {
@@ -198,7 +188,7 @@
 
       @media (max-width: 768px) {
         .page-hero {
-          padding: 6rem 0 3rem;
+          padding: 3rem 0 1.75rem;
         }
 
         .about,
@@ -207,7 +197,7 @@
           padding: 3rem 0;
         }
 
-        .about .values-grid {
+        .values-grid {
           grid-template-columns: 1fr;
         }
 
@@ -225,11 +215,12 @@
   </head>
   <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="navbar" aria-label="Main">
       <div class="container">
         <div class="nav-wrapper">
           <div class="nav-brand">
-            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <p class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</p>
             <span class="location-badge">North Port, FL</span>
           </div>
 
@@ -238,6 +229,9 @@
             <li><a href="./services.html">Services</a></li>
             <li><a href="./about.html">About</a></li>
             <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./tax-learning-library.html">Tax Learning Library</a>
+            </li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -251,7 +245,7 @@
             />
           </a>
 
-          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+          <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
             <i class="fas fa-bars"></i>
           </button>
         </div>
@@ -259,7 +253,7 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu" inert>
       <button class="mobile-close" aria-label="Close mobile menu">
         <i class="fas fa-times"></i>
       </button>
@@ -268,10 +262,12 @@
         <li><a href="./services.html">Services</a></li>
         <li><a href="./about.html">About</a></li>
         <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./tax-learning-library.html">Tax Learning Library</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
 
+    <main id="main-content" tabindex="-1">
     <!-- Page Hero -->
     <section class="page-hero">
       <div class="container">
@@ -303,8 +299,7 @@
             <span class="label">Meet the Owner</span>
             <h2>David Ayala-Irizarry</h2>
             <p class="subtitle">
-              Bringing 10+ years of professional tax expertise to North Port,
-              Florida
+              Professional tax expertise in North Port, Florida since 2014
             </p>
 
             <div class="credentials">
@@ -320,7 +315,7 @@
               </div>
               <div class="credential">
                 <i class="fas fa-briefcase"></i>
-                <span>10 Years Tax & Accounting Experience</span>
+                <span>Tax & Accounting Experience Since 2014</span>
               </div>
               <div class="credential">
                 <i class="fas fa-certificate"></i>
@@ -329,8 +324,8 @@
             </div>
 
             <p>
-              David brings a decade of professional tax and accounting
-              experience to the Southwest Florida community. He holds an MBA in
+              David has practiced tax and accounting since 2014, serving the
+              Southwest Florida community. He holds an MBA in
               Accounting and a Bachelor of Science in Accounting from SUNY New
               Paltz (AACSB International accredited), graduating with Dean's
               List honors for both degrees.
@@ -665,6 +660,8 @@
       </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
@@ -742,7 +739,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta

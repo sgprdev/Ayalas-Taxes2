@@ -11,7 +11,7 @@
     </title>
     <meta
       name="description"
-      content="Professional tax preparation & bookkeeping services in North Port, Venice, Port Charlotte, Englewood & Punta Gorda Florida. Master's in Accounting. 10+ years experience. Free consultation. Call (845) 428-0025."
+      content="Professional tax preparation & bookkeeping services in North Port, Venice, Port Charlotte, Englewood & Punta Gorda Florida. Master's in Accounting. Experience since 2014. Free consultation. Call (845) 428-0025."
     />
     <meta
       name="keywords"
@@ -67,8 +67,8 @@
         "@type": "AccountingService",
         "name": "Ayala's Taxes and Bookkeeping LLC",
         "image": "./images/favicon.jpg",
-        "@id": "https://ayalastaxes.com",
-        "url": "https://ayalastaxes.com",
+        "@id": "https://ayalastaxesandbookkeeping.com",
+        "url": "https://ayalastaxesandbookkeeping.com",
         "telephone": "845-428-0025",
         "alternativeHeadline": "Professional Tax Preparation and Bookkeeping Services",
         "priceRange": "$50-$125",
@@ -158,7 +158,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Bookkeeping Services",
-                "description": "Professional bookkeeping services for small businesses"
+                "description": "Professional bookkeeping services for small businesses. Clients do not need software. We use our own."
               }
             },
             {
@@ -183,11 +183,12 @@
   </head>
   <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="navbar" aria-label="Main">
       <div class="container">
         <div class="nav-wrapper">
           <div class="nav-brand">
-            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <p class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</p>
             <span class="location-badge">North Port, FL</span>
           </div>
 
@@ -196,6 +197,9 @@
             <li><a href="./services.html">Services</a></li>
             <li><a href="./about.html">About</a></li>
             <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./tax-learning-library.html">Tax Learning Library</a>
+            </li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -209,7 +213,7 @@
             />
           </a>
 
-          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+          <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
             <i class="fas fa-bars"></i>
           </button>
         </div>
@@ -217,7 +221,7 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu" inert>
       <button class="mobile-close" aria-label="Close mobile menu">
         <i class="fas fa-times"></i>
       </button>
@@ -226,12 +230,25 @@
         <li><a href="./services.html">Services</a></li>
         <li><a href="./about.html">About</a></li>
         <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./tax-learning-library.html">Tax Learning Library</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
 
+    <main id="main-content" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Your Local Tax & Bookkeeping Experts in North Port</h1>
+        <p>
+          Professional, friendly tax preparation and bookkeeping services for
+          individuals and small businesses throughout North Port, Venice, Port
+          Charlotte, Englewood, and Punta Gorda, FL.
+        </p>
+      </div>
+    </section>
+
     <!-- Hero Section -->
-    <section id="home" class="hero">
+    <section id="home" class="hero hero-continued">
       <div class="container">
         <div class="hero-content">
           <div class="hero-badge">
@@ -240,12 +257,6 @@
               >Trusted Since 2018 | Hudson Valley NY & Southwest Florida</span
             >
           </div>
-          <h1>Your Local Tax & Bookkeeping Experts in North Port</h1>
-          <p class="hero-text">
-            Professional, friendly tax preparation and bookkeeping services for
-            individuals and small businesses throughout North Port, Venice, Port
-            Charlotte, Englewood, and Punta Gorda, FL.
-          </p>
 
           <div class="hero-features">
             <div class="feature">
@@ -254,7 +265,7 @@
             </div>
             <div class="feature">
               <i class="fas fa-check-circle"></i>
-              <span>10+ Years Experience</span>
+              <span>Experience Since 2014</span>
             </div>
             <div class="feature">
               <i class="fas fa-check-circle"></i>
@@ -316,7 +327,7 @@
                 nationwide.
               </p>
               <a href="./services.html" class="service-link"
-                >Learn More <i class="fas fa-arrow-right"></i
+                >Learn More <span class="visually-hidden">about individual tax preparation</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -335,7 +346,7 @@
                 clients nationwide.
               </p>
               <a href="./services.html" class="service-link"
-                >Learn More <i class="fas fa-arrow-right"></i
+                >Learn More <span class="visually-hidden">about small business taxes</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -351,10 +362,11 @@
               <h3>Bookkeeping Services</h3>
               <p>
                 Professional bookkeeping services for North Port area and
-                remote clients nationwide.
+                remote clients nationwide. You don't need any software. We use
+                our own.
               </p>
               <a href="./services.html" class="service-link"
-                >Learn More <i class="fas fa-arrow-right"></i
+                >Learn More <span class="visually-hidden">about bookkeeping services</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -370,7 +382,7 @@
               <h3>Tax Planning & Consulting</h3>
               <p>Proactive planning to reduce your tax burden.</p>
               <a href="./services.html" class="service-link"
-                >Learn More <i class="fas fa-arrow-right"></i
+                >Learn More <span class="visually-hidden">about tax planning and consulting</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -464,8 +476,8 @@
             />
             <div class="stats-badge">
               <div class="stat">
-                <span class="stat-number">11+</span>
-                <span class="stat-label">Years Experience</span>
+                <span class="stat-number">Since 2014</span>
+                <span class="stat-label">Tax Experience</span>
               </div>
               <div class="stat">
                 <span class="stat-number">Since 2018</span>
@@ -512,6 +524,8 @@
         </div>
       </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -590,7 +604,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta

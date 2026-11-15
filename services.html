@@ -54,7 +54,7 @@
 
     <style>
       .page-hero {
-        padding: 8rem 0 4rem;
+        padding: 4rem 0 2rem;
         background: linear-gradient(
           135deg,
           var(--primary-color) 0%,
@@ -62,7 +62,7 @@
         );
         color: white;
         text-align: center;
-        margin-top: 73px;
+        margin-top: var(--navbar-height, 140px);
       }
 
       .page-hero h1 {
@@ -89,11 +89,12 @@
   </head>
   <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="navbar" aria-label="Main">
       <div class="container">
         <div class="nav-wrapper">
           <div class="nav-brand">
-            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <p class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</p>
             <span class="location-badge">North Port, FL</span>
           </div>
 
@@ -102,6 +103,9 @@
             <li><a href="./services.html">Services</a></li>
             <li><a href="./about.html">About</a></li>
             <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./tax-learning-library.html">Tax Learning Library</a>
+            </li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -115,7 +119,7 @@
             />
           </a>
 
-          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+          <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
             <i class="fas fa-bars"></i>
           </button>
         </div>
@@ -123,7 +127,7 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu" inert>
       <button class="mobile-close" aria-label="Close mobile menu">
         <i class="fas fa-times"></i>
       </button>
@@ -132,10 +136,12 @@
         <li><a href="./services.html">Services</a></li>
         <li><a href="./about.html">About</a></li>
         <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./tax-learning-library.html">Tax Learning Library</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
 
+    <main id="main-content" tabindex="-1">
     <!-- Page Hero -->
     <section class="page-hero">
       <div class="container">
@@ -188,7 +194,7 @@
                 </li>
               </ul>
               <a href="./contact.html" class="service-link"
-                >Get Started <i class="fas fa-arrow-right"></i
+                >Get Started <span class="visually-hidden">with individual tax preparation</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -216,7 +222,7 @@
                 <li><i class="fas fa-check"></i> Multi-State Filing</li>
               </ul>
               <a href="./contact.html" class="service-link"
-                >Get Started <i class="fas fa-arrow-right"></i
+                >Get Started <span class="visually-hidden">with small business taxes</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -232,20 +238,20 @@
               <h3>Bookkeeping Services</h3>
               <p>
                 Professional bookkeeping for North Port area businesses and
-                remote clients nationwide. Keep your finances organized with
-                expert bookkeeping software management.
+                remote clients nationwide. You don't need any software. We use
+                our own.
               </p>
               <ul>
                 <li><i class="fas fa-check"></i> Transaction Recording</li>
                 <li><i class="fas fa-check"></i> Bank Reconciliation</li>
                 <li><i class="fas fa-check"></i> Financial Reports</li>
-                <li><i class="fas fa-check"></i> Bookkeeping Software Setup</li>
+                <li><i class="fas fa-check"></i> We Use Our Own Software</li>
                 <li>
                   <i class="fas fa-check"></i> Accounts Payable/Receivable
                 </li>
               </ul>
               <a href="./contact.html" class="service-link"
-                >Get Started <i class="fas fa-arrow-right"></i
+                >Get Started <span class="visually-hidden">with bookkeeping services</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -275,7 +281,7 @@
                 </li>
               </ul>
               <a href="./contact.html" class="service-link"
-                >Get Started <i class="fas fa-arrow-right"></i
+                >Get Started <span class="visually-hidden">with tax planning and consulting</span><i class="fas fa-arrow-right"></i
               ></a>
             </div>
           </div>
@@ -438,6 +444,8 @@
       </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
@@ -515,7 +523,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta

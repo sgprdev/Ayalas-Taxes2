@@ -55,7 +55,7 @@
     <style>
       /* Page-specific styles */
       .page-hero {
-        padding: 8rem 0 4rem;
+        padding: 4rem 0 2rem;
         background: linear-gradient(
           135deg,
           var(--primary-color) 0%,
@@ -63,7 +63,7 @@
         );
         color: white;
         text-align: center;
-        margin-top: 73px;
+        margin-top: var(--navbar-height, 140px);
       }
 
       .page-hero h1 {
@@ -306,7 +306,7 @@
 
       @media (max-width: 768px) {
         .page-hero {
-          padding: 6rem 0 3rem;
+          padding: 3rem 0 1.75rem;
         }
 
         .contact-section,
@@ -336,11 +336,12 @@
   </head>
   <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="navbar" aria-label="Main">
       <div class="container">
         <div class="nav-wrapper">
           <div class="nav-brand">
-            <h1 class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</h1>
+            <p class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</p>
             <span class="location-badge">North Port, FL</span>
           </div>
 
@@ -349,6 +350,9 @@
             <li><a href="./services.html">Services</a></li>
             <li><a href="./about.html">About</a></li>
             <li><a href="./prices.html">Pricing</a></li>
+            <li>
+              <a href="./tax-learning-library.html">Tax Learning Library</a>
+            </li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -362,7 +366,7 @@
             />
           </a>
 
-          <button class="mobile-toggle" aria-label="Toggle mobile menu">
+          <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
             <i class="fas fa-bars"></i>
           </button>
         </div>
@@ -370,7 +374,7 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu" inert>
       <button class="mobile-close" aria-label="Close mobile menu">
         <i class="fas fa-times"></i>
       </button>
@@ -379,10 +383,12 @@
         <li><a href="./services.html">Services</a></li>
         <li><a href="./about.html">About</a></li>
         <li><a href="./prices.html">Pricing</a></li>
+        <li><a href="./tax-learning-library.html">Tax Learning Library</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
 
+    <main id="main-content" tabindex="-1">
     <!-- Page Hero -->
     <section class="page-hero">
       <div class="container">
@@ -436,7 +442,7 @@
                   >
                     Preferred Method of Contact
                   </p>
-                  <p style="color: var(--secondary-color); font-weight: 600" class="bounce-text">
+                  <p style="color: var(--secondary-ink); font-weight: 600" class="bounce-text">
                     Texting encouraged! Quick and convenient.
                   </p>
                 </div>
@@ -601,6 +607,8 @@
       </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
@@ -678,7 +686,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2024 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
