@@ -3,19 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://ayalastaxesandbookkeeping.com/about.html" />
 
     <!-- SEO Meta Tags -->
     <title>
-      About David Ayala-Irizarry | Master's in Accounting | North Port Tax
-      Professional | Ayala's Taxes
+      About David Ayala-Irizarry | MBA in Accounting | Ayala's Taxes &amp;
+      Bookkeeping
     </title>
     <meta
       name="description"
-      content="Meet David Ayala-Irizarry, owner of Ayala's Taxes and Bookkeeping LLC in North Port, FL. Master's in Accounting from SUNY New Paltz. Tax experience since 2014, serving Venice, Port Charlotte, Englewood & Punta Gorda."
+      content="Meet David Ayala-Irizarry, owner of Ayala's Taxes and Bookkeeping LLC in North Port, Florida. MBA in Accounting from SUNY New Paltz. Tax preparation and bookkeeping experience since 2014, serving clients locally and nationwide."
     />
     <meta
       name="keywords"
-      content="David Ayala-Irizarry, tax preparer North Port FL, accountant Venice FL, CPA North Port, family owned tax business Florida, Master's in Accounting"
+      content="David Ayala-Irizarry, Ayala's Taxes and Bookkeeping, tax preparation North Port FL, bookkeeping North Port FL, MBA Accounting SUNY New Paltz, family owned tax business Florida"
     />
     <meta name="geo.region" content="US-FL" />
     <meta name="geo.placename" content="North Port" />
@@ -23,11 +24,11 @@
     <!-- Open Graph Tags -->
     <meta
       property="og:title"
-      content="About Ayala's Taxes - North Port, FL Tax Professional"
+      content="About Ayala's Taxes & Bookkeeping | North Port, FL"
     />
     <meta
       property="og:description"
-      content="Family-owned tax and bookkeeping business serving Southwest Florida since 2018. Expert, personalized service."
+      content="Personalized tax preparation and bookkeeping for individuals and small businesses, based in North Port, Florida, and serving clients nationwide."
     />
     <meta property="og:type" content="website" />
 
@@ -68,77 +69,232 @@
       .page-hero h1 {
         color: white;
         margin-bottom: 1rem;
+        overflow-wrap: break-word;
       }
 
       .page-hero p {
         font-size: 1.25rem;
-        color: rgba(255, 255, 255, 0.9);
-        max-width: 800px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.95);
+        max-width: 46rem;
         margin: 0 auto;
+        overflow-wrap: break-word;
       }
 
-      .about {
-        padding: 5rem 0;
+      .owner-section,
+      .company-values,
+      .timeline,
+      .company-section {
+        padding: 3.5rem 0;
+      }
+
+      .about-page .section-header {
+        margin-bottom: 2rem;
+      }
+
+      .about-page .section-header h2 {
+        margin-bottom: 0.75rem;
+        overflow-wrap: break-word;
+      }
+
+      .about-page .section-header p:last-child {
+        margin-bottom: 0;
+      }
+
+      .owner-layout {
+        display: grid;
+        gap: 1.75rem;
+        align-items: start;
+      }
+
+      .owner-media {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.35rem;
+        min-width: 0;
+      }
+
+      .owner-photo,
+      .owner-diploma {
+        width: min(100%, 20rem);
+        margin: 0;
+      }
+
+      .owner-photo img,
+      .owner-diploma img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .owner-photo img {
+        border-radius: 1rem;
+        box-shadow: var(--shadow-xl);
+      }
+
+      .owner-copy h2 {
+        margin-bottom: 0.45rem;
+        overflow-wrap: break-word;
+      }
+
+      .owner-role {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.3rem 0.65rem;
+        align-items: center;
+        margin-bottom: 0.45rem;
+        color: var(--primary-color);
+        font-family: var(--font-heading);
+        font-size: 1.125rem;
+        font-weight: 700;
+        line-height: 1.45;
+      }
+
+      .owner-since {
+        margin-bottom: 1.15rem;
+        color: var(--text-primary);
+        font-weight: 600;
+      }
+
+      .owner-copy p {
+        max-width: 42rem;
+        line-height: 1.7;
+        overflow-wrap: break-word;
+      }
+
+      .owner-diploma img {
+        border: 2px solid var(--secondary-color);
+        background: white;
+      }
+
+      .owner-diploma figcaption {
+        margin: 0.55rem 0 0;
+        text-align: center;
+        color: var(--text-primary);
+        font-size: 0.875rem;
+        font-weight: 600;
+        line-height: 1.4;
+      }
+
+      .diploma-open {
+        display: block;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+      }
+
+      .diploma-dialog {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        margin: 0;
+        padding: 1rem;
+        border: none;
+        background: transparent;
+        overflow: hidden;
+      }
+
+      .diploma-dialog[open] {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .diploma-dialog::backdrop {
+        background: rgba(31, 41, 55, 0.82);
+      }
+
+      .diploma-dialog-panel {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.75rem;
+        width: min(56rem, 100%);
+        max-height: 100%;
+      }
+
+      .diploma-close {
+        min-height: 2.75rem;
+        padding: 0.5rem 1rem;
+        border: 2px solid var(--gold-on-dark);
+        border-radius: 0.5rem;
+        background: var(--primary-color);
+        color: white;
+        font-family: var(--font-primary);
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.2;
+        cursor: pointer;
+      }
+
+      .diploma-dialog-panel img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: calc(100dvh - 5.5rem);
+        object-fit: contain;
+        background: white;
+        border: 2px solid var(--secondary-color);
+      }
+
+      .diploma-close:focus-visible,
+      .diploma-dialog:focus-visible {
+        outline: 3px solid var(--gold-on-dark);
+        outline-offset: 3px;
       }
 
       .company-values {
-        padding: 5rem 0;
         background: var(--bg-secondary);
       }
 
-      .values-grid {
+      .values-grid,
+      .company-grid {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
-        margin-top: 3rem;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
       }
 
       .value-card {
         background: white;
-        padding: 2.5rem;
+        padding: 1.5rem 1.35rem 1.4rem;
         border-radius: 1rem;
+        border-top: 4px solid var(--primary-color);
         text-align: center;
         box-shadow: var(--shadow-md);
-        transition: var(--transition);
+        min-width: 0;
       }
 
       .value-card:hover {
-        transform: translateY(-5px);
+        transform: translateY(-4px);
         box-shadow: var(--shadow-lg);
       }
 
-      .value-icon {
-        width: 120px;
-        height: 120px;
-        background: var(--bg-accent);
-        color: var(--primary-color);
-        border-radius: 1rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 2rem;
-        margin: 0 auto 1.5rem;
-        overflow: hidden;
-      }
-
-      .value-icon img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
+      .value-card h3,
+      .company-card h3,
+      .timeline-content h3 {
+        color: var(--text-primary);
+        overflow-wrap: break-word;
       }
 
       .value-card h3 {
-        color: var(--text-primary);
-        margin-bottom: 1rem;
+        font-size: 1.25rem;
+        margin-bottom: 0.65rem;
       }
 
-      .value-card p {
+      .value-card p,
+      .company-card p,
+      .timeline-content p {
         margin: 0;
         line-height: 1.7;
-      }
-
-      .timeline {
-        padding: 5rem 0;
+        overflow-wrap: break-word;
       }
 
       .timeline-container {
@@ -149,8 +305,9 @@
       .timeline-item {
         display: flex;
         gap: 2rem;
-        margin-bottom: 3rem;
+        margin-bottom: 1.75rem;
         position: relative;
+        min-width: 0;
       }
 
       .timeline-item:last-child {
@@ -158,32 +315,119 @@
       }
 
       .timeline-year {
-        flex-shrink: 0;
-        width: 120px;
+        flex: 0 0 auto;
+        width: 9.75rem;
         text-align: right;
       }
 
       .timeline-year .year {
-        font-size: 1.5rem;
+        font-family: var(--font-heading);
+        font-size: clamp(1.2rem, 2vw, 1.45rem);
         font-weight: 700;
+        line-height: 1.25;
         color: var(--primary-color);
+        white-space: nowrap;
       }
 
       .timeline-content {
         flex: 1;
-        padding: 2rem;
+        min-width: 0;
+        padding: 1.5rem 1.35rem;
         background: var(--bg-secondary);
         border-radius: 1rem;
         border-left: 4px solid var(--primary-color);
       }
 
       .timeline-content h3 {
-        color: var(--text-primary);
-        margin-bottom: 0.75rem;
+        margin-bottom: 0.65rem;
+        font-size: 1.25rem;
       }
 
-      .timeline-content p {
-        margin: 0;
+      .timeline-content p + p {
+        margin-top: 0.75rem;
+      }
+
+      .company-intro {
+        max-width: 48rem;
+        margin: 0 auto;
+        padding: 1.5rem 1.35rem 0.5rem;
+        background: var(--bg-accent);
+        border-left: 4px solid var(--primary-color);
+        border-radius: 1rem;
+      }
+
+      .company-intro p {
+        line-height: 1.7;
+        overflow-wrap: break-word;
+      }
+
+      .company-grid {
+        max-width: 60rem;
+        margin: 1.5rem auto 0;
+      }
+
+      .company-card {
+        min-width: 0;
+        padding: 1.25rem;
+        background: var(--bg-accent);
+        border-radius: 1rem;
+        border-top: 4px solid var(--primary-color);
+        box-shadow: var(--shadow-sm);
+      }
+
+      .company-card h3 {
+        font-size: 1.15rem;
+        margin-bottom: 0.4rem;
+      }
+
+      .about-page a:focus-visible,
+      .about-page button:focus-visible {
+        outline: 3px solid var(--secondary-ink);
+        outline-offset: 3px;
+      }
+
+      .about-page .footer a:focus-visible,
+      .about-page .cta a:focus-visible,
+      .about-page .btn-nav:focus-visible,
+      .about-page .skip-link:focus {
+        outline: 3px solid var(--gold-on-dark);
+        outline-offset: 3px;
+      }
+
+      .about-page .cta-buttons .btn {
+        white-space: normal;
+        max-width: 100%;
+      }
+
+      .about-page .cta-contact a {
+        overflow-wrap: anywhere;
+        max-width: 100%;
+        justify-content: center;
+        text-align: center;
+      }
+
+      @media (min-width: 768px) {
+        .values-grid,
+        .company-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 1.35rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .owner-layout {
+          grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+          gap: 2.5rem 3rem;
+        }
+
+        .owner-media {
+          align-items: stretch;
+        }
+
+        .owner-photo,
+        .owner-diploma {
+          width: 100%;
+        }
       }
 
       @media (max-width: 768px) {
@@ -191,29 +435,44 @@
           padding: 3rem 0 1.75rem;
         }
 
-        .about,
-        .company-values,
-        .timeline {
-          padding: 3rem 0;
+        .page-hero p {
+          font-size: 1.05rem;
         }
 
-        .values-grid {
-          grid-template-columns: 1fr;
+        .owner-section,
+        .company-values,
+        .timeline,
+        .company-section {
+          padding: 2.75rem 0;
         }
 
         .timeline-item {
           flex-direction: column;
-          gap: 1rem;
+          gap: 0.65rem;
         }
 
         .timeline-year {
-          width: 100%;
+          width: auto;
           text-align: left;
+        }
+
+        .about-page .cta {
+          background-attachment: scroll;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .value-card {
+          transition: none;
+        }
+
+        .value-card:hover {
+          transform: none;
         }
       }
     </style>
   </head>
-  <body>
+  <body class="about-page">
     <!-- Navigation -->
     <a class="skip-link" href="#main-content">Skip to content</a>
     <nav class="navbar" aria-label="Main">
@@ -227,11 +486,12 @@
           <ul class="nav-menu">
             <li><a href="./index.html">Home</a></li>
             <li><a href="./services.html">Services</a></li>
-            <li><a href="./about.html">About</a></li>
             <li><a href="./prices.html">Pricing</a></li>
             <li>
-              <a href="./tax-learning-library.html">Tax Learning Library</a>
+              <a href="./tax-learning-library.html">Tax Resources</a>
             </li>
+            <li><a href="./about.html" aria-current="page">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -242,6 +502,8 @@
               src="./images/ayalas-logo.svg"
               alt="Ayala's Taxes and Bookkeeping LLC Logo"
               class="logo-image"
+              width="550"
+              height="150"
             />
           </a>
 
@@ -260,10 +522,13 @@
       <ul>
         <li><a href="./index.html">Home</a></li>
         <li><a href="./services.html">Services</a></li>
-        <li><a href="./about.html">About</a></li>
         <li><a href="./prices.html">Pricing</a></li>
-        <li><a href="./tax-learning-library.html">Tax Learning Library</a></li>
+        <li><a href="./tax-learning-library.html">Tax Resources</a></li>
+        <li><a href="./about.html" aria-current="page">About</a></li>
         <li><a href="./contact.html">Contact</a></li>
+        <li>
+          <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
+        </li>
       </ul>
     </div>
 
@@ -271,93 +536,91 @@
     <!-- Page Hero -->
     <section class="page-hero">
       <div class="container">
-        <h1>About Ayala's Taxes & Bookkeeping</h1>
+        <h1>About Ayala's Taxes &amp; Bookkeeping</h1>
         <p>
-          Your trusted, family-owned tax and bookkeeping partner serving North
-          Port and Southwest Florida since 2018.
+          Personalized tax preparation and bookkeeping services for individuals
+          and small businesses, based in North Port, Florida, and serving
+          clients nationwide.
         </p>
       </div>
     </section>
 
     <!-- About Section -->
-    <section class="about">
+    <section class="owner-section" aria-labelledby="owner-heading">
       <div class="container">
-        <div class="about-content">
-          <div class="about-image">
-            <img
-              src="./images/megrad.jpg"
-              alt="David Ayala-Irizarry, Owner of Ayala's Taxes and Bookkeeping LLC in North Port Florida"
-            />
-            <img
-              src="./images/Diploma.png"
-              alt="MBA in Accounting Diploma from SUNY New Paltz"
-              style="margin-top: 2rem; width: 100%; border: 3px solid #333; border-radius: 1rem; box-shadow: var(--shadow-lg);"
-            />
+        <div class="owner-layout">
+          <div class="owner-media">
+            <figure class="owner-photo">
+              <img
+                src="./images/megrad.jpg"
+                alt="David Ayala-Irizarry wearing a blue graduation cap and gown outdoors"
+                width="720"
+                height="960"
+              />
+            </figure>
+
+            <figure class="owner-diploma">
+              <button
+                type="button"
+                class="diploma-open"
+                aria-haspopup="dialog"
+                aria-controls="diploma-lightbox"
+                aria-label="View enlarged MBA diploma"
+              >
+                <img
+                  src="./images/Diploma.png"
+                  alt=""
+                  width="1584"
+                  height="1224"
+                />
+              </button>
+              <figcaption>MBA — SUNY New Paltz, 2019</figcaption>
+            </figure>
           </div>
 
-          <div class="about-text">
+          <div class="owner-copy">
             <span class="label">Meet the Owner</span>
-            <h2>David Ayala-Irizarry</h2>
-            <p class="subtitle">
-              Professional tax expertise in North Port, Florida since 2014
+            <h2 id="owner-heading">David Ayala-Irizarry</h2>
+            <p class="owner-role">
+              <span>MBA in Accounting</span>
+              <span class="role-sep" aria-hidden="true">|</span>
+              <span>Tax Preparation &amp; Bookkeeping Professional</span>
             </p>
-
-            <div class="credentials">
-              <div class="credential">
-                <i class="fas fa-graduation-cap"></i>
-                <span
-                  >MBA in Accounting - SUNY New Paltz (AACSB Accredited)</span
-                >
-              </div>
-              <div class="credential">
-                <i class="fas fa-award"></i>
-                <span>Dean's List - GPA 3.69 (MBA) | 3.55 (BS)</span>
-              </div>
-              <div class="credential">
-                <i class="fas fa-briefcase"></i>
-                <span>Tax & Accounting Experience Since 2014</span>
-              </div>
-              <div class="credential">
-                <i class="fas fa-certificate"></i>
-                <span>Bachelor of Science in Accounting - SUNY New Paltz</span>
-              </div>
-            </div>
+            <p class="owner-since">Accounting and Tax Experience Since 2014</p>
 
             <p>
-              David has practiced tax and accounting since 2014, serving the
-              Southwest Florida community. He holds an MBA in
-              Accounting and a Bachelor of Science in Accounting from SUNY New
-              Paltz (AACSB International accredited), graduating with Dean's
-              List honors for both degrees.
+              David Ayala-Irizarry is the owner of Ayala's Taxes and Bookkeeping
+              LLC. He holds a Master of Business Administration (MBA) in
+              Accounting from SUNY New Paltz and has worked in tax preparation
+              and accounting since 2014.
             </p>
 
             <p>
-              Since 2014, David has prepared hundreds of individual and business
-              tax returns, gaining extensive hands-on experience working at CPA
-              firms and accounting firms in New York. His expertise includes
-              individual tax preparation, small business profit and loss
-              analysis, rental property taxation, bookkeeping, payroll
-              processing and reporting, sales tax compliance, bank
-              reconciliation, and tax planning strategies.
+              David began his career working at CPA and accounting firms in New
+              York, where he gained hands-on experience preparing individual and
+              business tax returns, maintaining financial records, and assisting
+              clients with their accounting needs.
             </p>
 
             <p>
-              David is proficient in various bookkeeping and tax preparation
-              software and accounting systems. His experience includes working
-              with clients year-round on tax preparation, maintaining monthly
-              books including payroll and journal entries, preparing 1099s and
-              W-2s, and providing comprehensive tax planning advice. In 2018, he
-              founded Ayala's Taxes and Bookkeeping LLC, and in 2021 relocated
-              to North Port, Florida to serve the Southwest Florida community.
+              His professional experience includes individual and small business
+              tax preparation, bookkeeping, bank reconciliations, financial
+              statements, payroll reporting, sales tax, rental property
+              reporting, and tax planning.
             </p>
 
             <p>
-              David's approach combines technical expertise with a genuine
-              commitment to helping clients navigate the complexities of tax
-              preparation and financial planning. He personally meets with
-              clients to understand their unique situations, analyzes their
-              financial information thoroughly, and provides clear explanations
-              of results and strategies to minimize tax liability.
+              In 2018, David established Ayala's Taxes and Bookkeeping LLC to
+              provide personalized tax and bookkeeping services. He relocated to
+              North Port, Florida, in 2021 and continues to serve individuals
+              and small businesses locally and throughout the United States.
+            </p>
+
+            <p>
+              David believes tax preparation should be more than simply filing a
+              return. He takes time to understand each client's situation,
+              explain their tax results, and help them make informed financial
+              decisions.
             </p>
           </div>
         </div>
@@ -365,44 +628,49 @@
     </section>
 
     <!-- Company Story Timeline -->
-    <section class="timeline">
+    <section class="timeline" aria-labelledby="story-heading">
       <div class="container">
         <div class="section-header">
           <span class="label">Our Journey</span>
-          <h2>Our Story</h2>
+          <h2 id="story-heading">Our Story</h2>
           <p>
-            From education to entrepreneurship, building a trusted tax service
-            in Southwest Florida
+            From accounting education and professional experience to building a
+            business focused on personalized client service.
           </p>
         </div>
 
         <div class="timeline-container">
           <div class="timeline-item">
             <div class="timeline-year">
-              <div class="year">2014-2016</div>
+              <div class="year">2014–2016</div>
             </div>
             <div class="timeline-content">
-              <h3>Started Career & Bachelor's Degree</h3>
+              <h3>Beginning in Tax Preparation</h3>
               <p>
-                Began career in tax preparation and accounting in 2014, working
-                seasonally at a CPA firm. Completed Bachelor of Science in
-                Accounting from SUNY New Paltz (AACSB accredited) in 2016 with
-                Dean's List honors (GPA 3.55).
+                David began working in tax preparation and accounting in 2014,
+                gaining experience at a CPA firm in New York.
+              </p>
+              <p>
+                In 2016, he earned his Bachelor of Science in Accounting from
+                SUNY New Paltz, graduating with Dean's List honors.
               </p>
             </div>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-year">
-              <div class="year">2017-2019</div>
+              <div class="year">2017–2019</div>
             </div>
             <div class="timeline-content">
-              <h3>CPA Firm Experience & MBA</h3>
+              <h3>Professional Experience &amp; Graduate Education</h3>
               <p>
-                Worked as Staff Accountant at a CPA firm in New York, preparing
-                individual and business tax returns, managing bookkeeping,
-                payroll, and sales tax compliance. Earned MBA in Accounting from
-                SUNY New Paltz in 2019 with Dean's List honors (GPA 3.69).
+                David worked as a Staff Accountant at a CPA firm in New York,
+                gaining experience with individual and business tax returns,
+                bookkeeping, payroll, and sales tax reporting.
+              </p>
+              <p>
+                In 2019, he earned his MBA in Accounting from SUNY New Paltz,
+                also graduating with Dean's List honors.
               </p>
             </div>
           </div>
@@ -412,11 +680,11 @@
               <div class="year">2018</div>
             </div>
             <div class="timeline-content">
-              <h3>Ayala's Taxes Founded</h3>
+              <h3>Ayala's Taxes &amp; Bookkeeping Founded</h3>
               <p>
-                Founded Ayala's Taxes and Bookkeeping LLC with a mission to
-                provide personalized, professional tax and bookkeeping services
-                to individuals and small businesses.
+                David established Ayala's Taxes and Bookkeeping LLC to provide
+                individuals and small businesses with accessible, personalized
+                tax preparation and bookkeeping services.
               </p>
             </div>
           </div>
@@ -426,27 +694,26 @@
               <div class="year">2021</div>
             </div>
             <div class="timeline-content">
-              <h3>Relocated to Florida</h3>
+              <h3>Relocation to Florida</h3>
               <p>
-                Moved to North Port, Florida and expanded Ayala's Taxes and
-                Bookkeeping LLC to serve the Southwest Florida community.
-                Continued providing comprehensive tax preparation, bookkeeping,
-                and tax planning services year-round.
+                David relocated to North Port, Florida, expanding his services
+                to individuals and businesses throughout Southwest Florida while
+                continuing to work with clients remotely.
               </p>
             </div>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-year">
-              <div class="year">Currently</div>
+              <div class="year">Today</div>
             </div>
             <div class="timeline-content">
-              <h3>Growing & Serving</h3>
+              <h3>Serving Clients Locally and Nationwide</h3>
               <p>
-                Continuing to serve individuals and businesses throughout North
-                Port, Venice, Port Charlotte, Englewood, Punta Gorda, and
-                clients nationwide with expert tax preparation, bookkeeping, and
-                consulting services.
+                Ayala's Taxes and Bookkeeping LLC continues to provide tax
+                preparation, bookkeeping, and consulting services to individuals
+                and small businesses in North Port and surrounding communities,
+                as well as clients throughout the United States.
               </p>
             </div>
           </div>
@@ -455,206 +722,139 @@
     </section>
 
     <!-- Company Values -->
-    <section class="company-values">
+    <section class="company-values" aria-labelledby="values-heading">
       <div class="container">
         <div class="section-header">
           <span class="label">Our Values</span>
-          <h2>What We Stand For</h2>
-          <p>
-            The principles that guide our work and relationships with clients
-          </p>
+          <h2 id="values-heading">What We Stand For</h2>
         </div>
 
         <div class="values-grid">
-          <div class="value-card">
-            <div class="value-icon">
-              <img
-                src="./images/pexels-mikhail-nilov-6964352.jpg"
-                alt="Trust and Integrity"
-              />
-            </div>
-            <h3>Trust & Integrity</h3>
+          <article class="value-card">
+            <h3>Trust &amp; Integrity</h3>
             <p>
-              We build lasting relationships based on honesty, transparency, and
-              ethical practices. Your financial information is always handled
-              with the utmost confidentiality.
+              We believe in honest communication, transparent pricing, and
+              treating every client's financial information with care and
+              confidentiality.
             </p>
-          </div>
+          </article>
 
-          <div class="value-card">
-            <div class="value-icon">
-              <img
-                src="./images/manager-8405057_1280.jpg"
-                alt="Personalized Service"
-              />
-            </div>
+          <article class="value-card">
             <h3>Personalized Service</h3>
             <p>
-              Every client is unique. We take the time to understand your
-              specific situation and provide tailored solutions that meet your
-              individual needs.
+              Every tax situation and business is different. We take time to
+              understand your needs and provide services tailored to your
+              circumstances.
             </p>
-          </div>
+          </article>
 
-          <div class="value-card">
-            <div class="value-icon">
-              <img
-                src="./images/Bookkeeping-1.jpg"
-                alt="Professional Excellence"
-              />
-            </div>
-            <h3>Professional Excellence</h3>
+          <article class="value-card">
+            <h3>Professional Experience</h3>
             <p>
-              We stay current with tax laws and accounting practices to provide
-              you with the most accurate, up-to-date advice and service.
+              Our services are supported by formal accounting education and
+              years of hands-on experience in tax preparation, bookkeeping, and
+              financial reporting.
             </p>
-          </div>
+          </article>
 
-          <div class="value-card">
-            <div class="value-icon">
-              <img
-                src="./images/pexels-cottonbro-5920940.jpg"
-                alt="Community Focus"
-              />
-            </div>
-            <h3>Community Focus</h3>
+          <article class="value-card">
+            <h3>Community Commitment</h3>
             <p>
-              As a local, family-owned business, we're committed to serving our
-              North Port and Southwest Florida community with care and
-              dedication.
+              As a family-owned business based in North Port, Florida, we value
+              long-term relationships with our clients and the communities we
+              serve.
             </p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- About Company Section -->
-    <section class="about">
+    <section class="company-section" aria-labelledby="company-heading">
       <div class="container">
         <div class="section-header">
           <span class="label">Our Company</span>
-          <h2>Ayala's Taxes and Bookkeeping LLC</h2>
+          <h2 id="company-heading">Ayala's Taxes and Bookkeeping LLC</h2>
         </div>
 
-        <div style="max-width: 900px; margin: 0 auto">
-          <div
-            style="
-              padding: 2.5rem;
-              background: var(--bg-accent);
-              border-left: 4px solid var(--primary-color);
-              border-radius: 1rem;
-              margin-bottom: 2rem;
-            "
-          >
+        <div class="company-intro">
+          <p>
+            Founded in 2018, Ayala's Taxes and Bookkeeping LLC provides
+            professional tax preparation and bookkeeping services for
+            individuals and small businesses.
+          </p>
+          <p>
+            We offer convenient remote services to clients nationwide, along
+            with in-person consultations for clients in the North Port and
+            surrounding Southwest Florida communities.
+          </p>
+          <p>
+            Our goal is to make tax preparation and bookkeeping easier to
+            understand while providing reliable, personalized service.
+          </p>
+        </div>
+
+        <div class="company-grid">
+          <article class="company-card">
+            <h3>Remote &amp; In-Person Services</h3>
             <p>
-              Ayala's Taxes and Bookkeeping LLC is a family-owned, remote-first
-              company proudly serving Southwest Florida since 2018. We help
-              individuals and small businesses manage their taxes and
-              bookkeeping with confidence.
+              Work with us remotely from anywhere in the United States, or
+              arrange an in-person consultation if you're located in the
+              Southwest Florida area.
             </p>
+          </article>
 
+          <article class="company-card">
+            <h3>Convenient Document Management</h3>
             <p>
-              Our secure, convenient remote model eliminates office visits while
-              offering in-person consultations for local North Port area clients
-              who prefer face-to-face meetings. This flexible approach allows us
-              to serve clients throughout the United States while maintaining
-              strong roots in the Southwest Florida community.
+              We offer electronic document exchange and signature options to
+              help simplify the tax preparation process.
             </p>
-          </div>
+          </article>
 
-          <div class="why-grid" style="margin-top: 3rem">
-            <div class="why-item">
-              <div class="why-icon">
-                <i class="fas fa-home"></i>
-              </div>
-              <div>
-                <h4>Remote & In-Person Options</h4>
-                <p>
-                  All services available remotely to clients anywhere in the
-                  United States. In-person visits available for North Port,
-                  Venice, Port Charlotte, Englewood, and Punta Gorda area
-                  residents and businesses.
-                </p>
-              </div>
-            </div>
+          <article class="company-card">
+            <h3>Free Initial Consultation</h3>
+            <p>
+              New clients receive a free initial consultation to discuss their
+              tax or bookkeeping needs, available services, and pricing.
+            </p>
+          </article>
 
-            <div class="why-item">
-              <div class="why-icon">
-                <i class="fas fa-shield-alt"></i>
-              </div>
-              <div>
-                <h4>Secure Document Management</h4>
-                <p>
-                  We use secure, encrypted systems for all document exchanges
-                  and electronic signatures. Your sensitive financial
-                  information is protected with bank-level security.
-                </p>
-              </div>
-            </div>
-
-            <div class="why-item">
-              <div class="why-icon">
-                <i class="fas fa-comments"></i>
-              </div>
-              <div>
-                <h4>Free Initial Consultation</h4>
-                <p>
-                  Every new client relationship starts with a free consultation.
-                  We'll discuss your needs, answer your questions, and provide a
-                  clear quote before beginning any work.
-                </p>
-              </div>
-            </div>
-
-            <div class="why-item">
-              <div class="why-icon">
-                <i class="fas fa-users"></i>
-              </div>
-              <div>
-                <h4>Easy Communication</h4>
-                <p>
-                  Reach us easily by call, text, or email. We encourage texting
-                  for quick questions! You work directly with David for
-                  consistent, personalized attention from start to finish.
-                </p>
-              </div>
-            </div>
-          </div>
+          <article class="company-card">
+            <h3>Direct Communication</h3>
+            <p>
+              Communicate by phone, text, or email. Clients work directly with
+              David throughout the tax preparation or bookkeeping process.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- CTA Section -->
-    <section class="cta">
+    <section class="cta" aria-labelledby="cta-heading">
       <div class="container">
         <div class="cta-content">
-          <h2>Ready to Work Together?</h2>
+          <h2 id="cta-heading">Ready to Work Together?</h2>
           <p>
-            Experience the difference of working with a local, family-owned tax
-            professional who truly cares about your success.
+            Whether you need assistance preparing your tax return, organizing
+            your business finances, or understanding your tax situation, we're
+            here to help.
           </p>
           <div class="cta-buttons">
             <a href="./contact.html" class="btn btn-primary btn-lg">
-              <i class="fas fa-calendar-check"></i>
               Get Free Consultation
             </a>
             <a href="./services.html" class="btn btn-outline btn-lg">
-              <i class="fas fa-list"></i>
               View Our Services
             </a>
           </div>
           <div class="cta-contact">
-            <a href="tel:845-428-0025">
-              <i class="fas fa-phone"></i> Call or Text: (845) 428-0025
-            </a>
-            <span class="divider">|</span>
-            <a href="tel:941-273-6177">
-              <i class="fas fa-phone"></i> (941) 273-6177
-            </a>
-            <span class="divider">|</span>
-            <a href="mailto:ayalastaxes@hotmail.com">
-              <i class="fas fa-envelope"></i> ayalastaxes@hotmail.com
-            </a>
+            <a href="tel:845-428-0025">Call or Text: (845) 428-0025</a>
+            <span class="divider" aria-hidden="true">|</span>
+            <a href="tel:941-273-6177">Phone: (941) 273-6177</a>
+            <span class="divider" aria-hidden="true">|</span>
+            <a href="mailto:ayalastaxes@hotmail.com">ayalastaxes@hotmail.com</a>
           </div>
         </div>
       </div>
@@ -672,6 +872,8 @@
                 src="./images/ayalas-logo.svg"
                 alt="Ayala's Taxes and Bookkeeping LLC Logo"
                 class="footer-logo-image"
+                width="550"
+                height="150"
               />
             </div>
             <p>
@@ -679,20 +881,10 @@
               Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
               Services also available nationwide remotely.
             </p>
-            <div class="social-links">
-              <a
-                href="https://www.facebook.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Follow us on Facebook"
-              >
-                <i class="fab fa-facebook"></i>
-              </a>
-            </div>
           </div>
 
           <div class="footer-col">
-            <h4>Quick Links</h4>
+            <h2>Quick Links</h2>
             <ul>
               <li><a href="./index.html">Home</a></li>
               <li><a href="./services.html">Services</a></li>
@@ -703,7 +895,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Our Services</h4>
+            <h2>Our Services</h2>
             <ul>
               <li><a href="./services.html">Tax Preparation</a></li>
               <li><a href="./services.html">Small Business Taxes</a></li>
@@ -713,7 +905,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Contact Us</h4>
+            <h2>Contact Us</h2>
             <ul class="contact-info">
               <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
               <li>
@@ -739,7 +931,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2026 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
@@ -749,6 +941,65 @@
       </div>
     </footer>
 
+    <dialog
+      id="diploma-lightbox"
+      class="diploma-dialog"
+      aria-labelledby="diploma-lightbox-title"
+    >
+      <div class="diploma-dialog-panel">
+        <button type="button" class="diploma-close">Close</button>
+        <h2 id="diploma-lightbox-title" class="visually-hidden">
+          Enlarged MBA diploma from SUNY New Paltz, 2019
+        </h2>
+        <img
+          src="./images/Diploma.png"
+          alt="Diploma from the State University of New York at New Paltz conferring a Master of Business Administration on David Ayala-Irizarry, dated May 21, 2019"
+          width="1584"
+          height="1224"
+        />
+      </div>
+    </dialog>
+
     <script src="./js/script.js"></script>
+    <script>
+      (function () {
+        var openButton = document.querySelector(".diploma-open");
+        var dialog = document.getElementById("diploma-lightbox");
+        if (!openButton || !dialog || typeof dialog.showModal !== "function") {
+          return;
+        }
+
+        var closeButton = dialog.querySelector(".diploma-close");
+        var panel = dialog.querySelector(".diploma-dialog-panel");
+
+        openButton.addEventListener("click", function () {
+          if (!dialog.open) {
+            dialog.showModal();
+          }
+          closeButton.focus();
+        });
+
+        closeButton.addEventListener("click", function () {
+          dialog.close();
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && dialog.open) {
+            event.preventDefault();
+            dialog.close();
+          }
+        });
+
+        dialog.addEventListener("click", function (event) {
+          if (!panel.contains(event.target)) {
+            dialog.close();
+          }
+        });
+
+        dialog.addEventListener("close", function () {
+          openButton.focus();
+        });
+      })();
+    </script>
   </body>
 </html>

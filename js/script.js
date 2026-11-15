@@ -35,6 +35,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (!mobileToggle || !mobileMenu || !mobileClose) return;
 
+    mobileMenu.setAttribute('role', 'dialog');
+    mobileMenu.setAttribute('aria-modal', 'true');
+    mobileMenu.setAttribute('aria-label', 'Main menu');
+
+    function backgroundNodes() {
+        return [
+            document.querySelector('.skip-link'),
+            document.getElementById('main-content'),
+            document.querySelector('.footer'),
+            document.querySelector('.logo')
+        ].filter(Boolean);
+    }
+
+    function setBackgroundInert(inert) {
+        backgroundNodes().forEach((node) => {
+            if (inert) node.setAttribute('inert', '');
+            else node.removeAttribute('inert');
+        });
+    }
+
     function menuItems() {
         return [mobileClose, ...mobileLinks];
     }
@@ -42,6 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
     function openMenu() {
         mobileMenu.classList.add('active');
         mobileMenu.removeAttribute('inert');
+        setBackgroundInert(true);
         mobileToggle.setAttribute('aria-expanded', 'true');
         mobileToggle.setAttribute('aria-label', 'Close menu');
         document.body.style.overflow = 'hidden';
@@ -51,6 +72,7 @@ document.addEventListener('DOMContentLoaded', function () {
     function closeMenu(returnFocus) {
         mobileMenu.classList.remove('active');
         mobileMenu.setAttribute('inert', '');
+        setBackgroundInert(false);
         mobileToggle.setAttribute('aria-expanded', 'false');
         mobileToggle.setAttribute('aria-label', 'Open menu');
         document.body.style.overflow = '';
@@ -127,10 +149,11 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             const target = document.querySelector(href);
             const navbarHeight = document.querySelector('.navbar').offsetHeight;
             const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
-            
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
             window.scrollTo({
                 top: targetPosition,
-                behavior: 'smooth'
+                behavior: reduceMotion ? 'auto' : 'smooth'
             });
             if (this.classList.contains('skip-link')) target.focus();
         }
@@ -156,8 +179,11 @@ const observer = new IntersectionObserver(function(entries) {
 
 // Observe elements for fade-in animation
 document.addEventListener('DOMContentLoaded', function() {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
+
     const animateElements = document.querySelectorAll('.service-card, .area-card, .why-item');
-    
+
     animateElements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(20px)';
@@ -165,6 +191,25 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(el);
     });
 });
+
+function syncScrollableTables() {
+    document.querySelectorAll('.form-table').forEach((region) => {
+        const overflows = region.scrollWidth > region.clientWidth + 2;
+        if (overflows) {
+            if (!region.hasAttribute('tabindex')) {
+                region.tabIndex = 0;
+                region.dataset.scrollTab = 'true';
+            }
+        } else if (region.dataset.scrollTab === 'true') {
+            region.removeAttribute('tabindex');
+            delete region.dataset.scrollTab;
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', syncScrollableTables);
+window.addEventListener('load', syncScrollableTables);
+window.addEventListener('resize', syncScrollableTables);
 
 // ===================================
 // FORM VALIDATION & HANDLING

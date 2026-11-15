@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://ayalastaxesandbookkeeping.com/tax-info.html" />
 
     <title>Tax Info | Ayala's Taxes & Bookkeeping</title>
     <meta
@@ -54,13 +55,14 @@
           <ul class="nav-menu">
             <li><a href="./index.html">Home</a></li>
             <li><a href="./services.html">Services</a></li>
-            <li><a href="./about.html">About</a></li>
             <li><a href="./prices.html">Pricing</a></li>
             <li>
-              <a href="./tax-learning-library.html" aria-current="page"
-                >Tax Learning Library</a
+              <a href="./tax-learning-library.html" aria-current="true"
+                >Tax Resources</a
               >
             </li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -71,6 +73,8 @@
               src="./images/ayalas-logo.svg"
               alt="Ayala's Taxes and Bookkeeping LLC Logo"
               class="logo-image"
+              width="550"
+              height="150"
             />
           </a>
 
@@ -88,21 +92,24 @@
       <ul>
         <li><a href="./index.html">Home</a></li>
         <li><a href="./services.html">Services</a></li>
-        <li><a href="./about.html">About</a></li>
         <li><a href="./prices.html">Pricing</a></li>
         <li>
-          <a href="./tax-learning-library.html" aria-current="page"
-            >Tax Learning Library</a
+          <a href="./tax-learning-library.html" aria-current="true"
+            >Tax Resources</a
           >
         </li>
+        <li><a href="./about.html">About</a></li>
         <li><a href="./contact.html">Contact</a></li>
+        <li>
+          <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
+        </li>
       </ul>
     </div>
 
     <div class="tax-library" id="main-content" tabindex="-1">
       <nav class="library-menu" aria-label="Tax learning topics">
         <div class="wrap">
-          <p class="library-menu-label">Tax Learning Library</p>
+          <a class="library-menu-label" href="./tax-learning-library.html">Tax Learning Library</a>
           <ul>
             <li><a href="./tax-info.html" aria-current="page">Tax Info</a></li>
             <li><a href="./client-tax-forms.html">Client Tax Forms</a></li>
@@ -111,10 +118,10 @@
           </ul>
         </div>
       </nav>
-      <section class="hero">
+      <section class="hero" aria-labelledby="library-title">
         <div class="wrap">
           <div class="eyebrow">Tax info</div>
-          <h1>Brackets, deductions, and a simple example.</h1>
+          <h1 id="library-title">Brackets, deductions, and a simple example.</h1>
           <p>See how a federal return is built, what the 2026 standard deduction is, how the tax brackets work, and how withholding changes a refund or a balance due.</p>
           <div class="note">Updated for the 2026 tax year · reviewed November 10, 2026</div>
         </div>
@@ -125,7 +132,7 @@
           <section class="intro" aria-label="How to use this library">
             <div class="panel" style="grid-column: 1 / -1">
               <h2>How a tax return works</h2>
-              <table>
+              <table class="steps-table">
                 <thead>
                   <tr>
                     <th scope="col">Step</th>
@@ -134,9 +141,11 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>
-                      1. Start with income
-                      <a href="./client-tax-forms.html#income-forms"
+                    <td class="step-cell">
+                      <span class="step-label">1. Start with income</span>
+                      <a
+                        class="step-link"
+                        href="./client-tax-forms.html#income-forms"
                         >View income forms</a
                       >
                     </td>
@@ -146,9 +155,11 @@
                     </td>
                   </tr>
                   <tr>
-                    <td>
-                      2. Subtract deductions
-                      <a href="./client-tax-forms.html#deduction-forms"
+                    <td class="step-cell">
+                      <span class="step-label">2. Subtract deductions</span>
+                      <a
+                        class="step-link"
+                        href="./client-tax-forms.html#deduction-forms"
                         >View deduction forms</a
                       >
                     </td>
@@ -159,14 +170,18 @@
                     </td>
                   </tr>
                   <tr>
-                    <td>3. Calculate total tax</td>
+                    <td class="step-cell">
+                      <span class="step-label">3. Calculate total tax</span>
+                    </td>
                     <td>
                       Figure income tax on taxable income. Subtract eligible
                       nonrefundable credits and add any other taxes that apply.
                     </td>
                   </tr>
                   <tr>
-                    <td>4. Figure the refund or balance due</td>
+                    <td class="step-cell">
+                      <span class="step-label">4. Figure the refund or balance due</span>
+                    </td>
                     <td>
                       Add federal income tax withheld, estimated payments, and
                       eligible refundable credits. Compare that amount with
@@ -576,6 +591,8 @@
                 src="./images/ayalas-logo.svg"
                 alt="Ayala's Taxes and Bookkeeping LLC Logo"
                 class="footer-logo-image"
+                width="550"
+                height="150"
               />
             </div>
             <p>
@@ -583,20 +600,10 @@
               Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
               Services also available nationwide remotely.
             </p>
-            <div class="social-links">
-              <a
-                href="https://www.facebook.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Follow us on Facebook"
-              >
-                <i class="fab fa-facebook"></i>
-              </a>
-            </div>
           </div>
 
           <div class="footer-col">
-            <h4>Quick Links</h4>
+            <h2>Quick Links</h2>
             <ul>
               <li><a href="./index.html">Home</a></li>
               <li><a href="./services.html">Services</a></li>
@@ -607,7 +614,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Our Services</h4>
+            <h2>Our Services</h2>
             <ul>
               <li><a href="./services.html">Tax Preparation</a></li>
               <li><a href="./services.html">Small Business Taxes</a></li>
@@ -617,7 +624,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Contact Us</h4>
+            <h2>Contact Us</h2>
             <ul class="contact-info">
               <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
               <li>
@@ -643,7 +650,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2026 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta

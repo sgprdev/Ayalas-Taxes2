@@ -54,6 +54,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--navbar-height, 140px) + 4.5rem);
   font-size: 16px;
 }
 
@@ -222,6 +223,17 @@ ul {
 
 .skip-link:focus {
   transform: none;
+  outline: 3px solid var(--text-primary);
+  outline-offset: 3px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  scroll-margin-top: calc(var(--navbar-height, 140px) + 4.5rem);
+  scroll-margin-bottom: 1rem;
 }
 
 .visually-hidden {
@@ -323,7 +335,8 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: max(1.25rem, calc((100% - 35.5rem) / 10));
+  flex-wrap: wrap;
+  gap: 0.75rem 1.35rem;
   order: 4;
   flex: 1 0 100%;
   margin-top: 0.15rem;
@@ -338,15 +351,25 @@ ul {
   white-space: nowrap;
 }
 
-.nav-menu a[aria-current='page'],
-.mobile-menu a[aria-current='page'] {
+.nav-menu a[aria-current],
+.mobile-menu a[aria-current] {
   color: var(--primary-color);
   font-weight: 700;
+  background: #e2bfc3;
+  border-radius: 0.25rem;
 }
 
 .nav-menu a:hover {
   color: var(--primary-color);
   transform: translateY(-4px);
+}
+
+.nav-menu a:focus-visible,
+.mobile-menu a:focus-visible,
+.mobile-toggle:focus-visible,
+.mobile-close:focus-visible {
+  outline: 3px solid var(--secondary-ink);
+  outline-offset: 3px;
 }
 
 .btn-nav {
@@ -366,6 +389,9 @@ ul {
 .mobile-toggle {
   display: none;
   order: 3;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.35rem;
   background: none;
   border: none;
   font-size: 1.5rem;
@@ -378,8 +404,11 @@ ul {
   position: fixed;
   top: 0;
   right: -100%;
-  width: 280px;
+  width: min(20rem, 100%);
   height: 100vh;
+  height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
   background: white;
   box-shadow: var(--shadow-xl);
   padding: 2rem;
@@ -394,6 +423,8 @@ ul {
 .mobile-close {
   display: block;
   margin-left: auto;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
   background: none;
   border: none;
   font-size: 1.5rem;
@@ -414,6 +445,14 @@ ul {
   font-size: 1.125rem;
   font-weight: 500;
   color: var(--text-primary);
+}
+
+.mobile-menu .btn-nav {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  white-space: normal;
+  text-align: center;
 }
 
 /* ===================================
@@ -441,6 +480,29 @@ ul {
   color: rgba(255, 255, 255, 0.9);
   max-width: 700px;
   margin: 0 auto;
+}
+
+/* Homepage intro only. Other pages keep the shared page-hero styles. */
+.home-hero .container {
+  max-width: 920px;
+}
+
+.home-hero h1 {
+  max-width: 16em;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.25rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.home-hero p {
+  max-width: 40rem;
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.95);
+  text-wrap: pretty;
 }
 
 .hero {
@@ -544,6 +606,90 @@ ul {
   width: 100%;
   border-radius: 1rem;
   box-shadow: var(--shadow-xl);
+}
+
+/* Homepage introductory section only (below the burgundy banner). */
+#home.hero.hero-continued {
+  padding: 2.5rem 0 3rem;
+}
+
+#home .container {
+  gap: 2.75rem;
+  align-items: start;
+}
+
+#home .hero-content,
+#home .hero-image {
+  min-width: 0;
+}
+
+#home .hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  order: 1;
+}
+
+#home .hero-image {
+  order: 2;
+}
+
+#home .hero-badge {
+  max-width: 100%;
+  margin-bottom: 0;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  line-height: 1.4;
+}
+
+#home .hero-badge span {
+  min-width: 0;
+}
+
+#home .hero-features {
+  display: grid;
+  gap: 0.55rem;
+  margin-bottom: 0;
+  width: 100%;
+}
+
+#home .hero-features .feature {
+  line-height: 1.4;
+}
+
+#home .hero-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 28rem;
+  margin-bottom: 0;
+}
+
+#home .hero-cta .btn {
+  width: 100%;
+  justify-content: center;
+  white-space: normal;
+  padding: 0.95rem 1.35rem;
+  line-height: 1.35;
+}
+
+#home .hero-cta .btn:focus-visible {
+  outline: 3px solid var(--secondary-ink);
+  outline-offset: 3px;
+}
+
+#home .trust-indicators {
+  width: 100%;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1.15rem;
+}
+
+#home .indicator {
+  font-size: 0.95rem;
+  line-height: 1.4;
 }
 
 /* ===================================
@@ -654,6 +800,148 @@ ul {
   color: var(--primary-dark);
 }
 
+/* Homepage service cards only. The Services page keeps the shared styles. */
+.home-services .services-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.home-services .service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+}
+
+.home-services .service-img {
+  height: 168px;
+  flex-shrink: 0;
+}
+
+.home-services .service-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.35rem 1.25rem 1.2rem;
+  min-width: 0;
+}
+
+.home-services .service-content h3 {
+  margin-bottom: 0.65rem;
+  line-height: 1.3;
+  font-size: 1.2rem;
+}
+
+.home-services .service-content p {
+  margin-bottom: 0;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.home-services .service-link {
+  margin-top: auto;
+  padding-top: 1.15rem;
+  align-self: flex-start;
+}
+
+.home-services .service-link:focus-visible {
+  outline: 3px solid var(--secondary-ink);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+/* ===================================
+   HOMEPAGE HOW IT WORKS
+   =================================== */
+.home-process {
+  padding: var(--section-padding);
+  background: var(--bg-secondary);
+}
+
+.home-process .section-header {
+  margin-bottom: 2.5rem;
+}
+
+.home-process-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.home-process-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  height: 100%;
+  padding: 1.5rem 1.35rem 1.4rem;
+  background: white;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.home-process-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 0.9rem;
+  border-radius: 0.85rem;
+  background: var(--bg-accent);
+  color: var(--primary-color);
+  font-size: 1.25rem;
+}
+
+.home-process-step {
+  margin: 0 0 0.35rem;
+  color: var(--secondary-ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.home-process-card h3 {
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.home-process-card p:last-child {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.home-process-cta {
+  margin-top: 2.25rem;
+  text-align: center;
+}
+
+.home-process-cta .btn:focus-visible {
+  outline: 3px solid var(--secondary-ink);
+  outline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .home-process .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .home-process-steps {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
 /* ===================================
    WHY CHOOSE US
    =================================== */
@@ -692,9 +980,10 @@ ul {
   font-size: 1.5rem;
 }
 
-.why-item h4 {
+.why-item h3 {
   color: var(--text-primary);
   margin-bottom: 0.5rem;
+  font-size: 1.25rem;
 }
 
 .why-item p {
@@ -1025,7 +1314,7 @@ ul {
   transform: translateY(-3px);
 }
 
-.footer-col h4 {
+.footer-col h2 {
   font-size: 1.125rem;
   margin-bottom: 1rem;
   color: white;
@@ -1040,6 +1329,7 @@ ul {
 .footer-col a {
   color: rgba(255, 255, 255, 0.7);
   font-size: 0.9375rem;
+  overflow-wrap: anywhere;
   transition: var(--transition);
 }
 
@@ -1099,15 +1389,6 @@ ul {
     font-size: 1rem;
   }
 
-  .nav-menu a {
-    font-size: 0.875rem;
-  }
-
-  .btn-nav {
-    padding: 0.5rem 0.85rem;
-    font-size: 0.8rem;
-  }
-
   .logo-image {
     height: 42px;
   }
@@ -1142,6 +1423,23 @@ ul {
 
   .hero-image {
     order: -1;
+  }
+
+  #home.hero.hero-continued {
+    padding: 2.25rem 0 2.75rem;
+  }
+
+  #home .container {
+    gap: 2rem;
+  }
+
+  #home .hero-image {
+    order: 2;
+  }
+
+  .home-services .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
   }
 
   .why-content {
@@ -1195,8 +1493,25 @@ ul {
     padding: 3rem 0 1.75rem;
   }
 
+  .home-hero {
+    padding: 2.75rem 0 2.25rem;
+  }
+
+  .home-hero h1 {
+    max-width: none;
+    letter-spacing: -0.015em;
+  }
+
   .hero {
     padding: 5rem 0 3rem;
+  }
+
+  #home.hero.hero-continued {
+    padding: 2rem 0 2.5rem;
+  }
+
+  #home .container {
+    gap: 1.75rem;
   }
 
   .hero-cta {
@@ -1215,6 +1530,11 @@ ul {
 
   .services-grid {
     grid-template-columns: 1fr;
+  }
+
+  .home-services .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
   }
 
   .areas-grid {
@@ -1250,16 +1570,16 @@ ul {
 }
 
 @media (max-width: 480px) {
-  html {
-    font-size: 14px;
-  }
-
   .section-header {
     margin-bottom: 2rem;
   }
 
   .service-content {
     padding: 1.5rem;
+  }
+
+  .home-services .services-grid {
+    grid-template-columns: 1fr;
   }
 
   .why-grid {
@@ -1273,5 +1593,24 @@ ul {
 
   .areas-grid {
     grid-template-columns: 1fr;
+  }
+
+  .btn {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://ayalastaxesandbookkeeping.com/prices.html" />
 
     <!-- SEO Meta Tags -->
     <title>
@@ -11,11 +12,11 @@
     </title>
     <meta
       name="description"
-      content="Transparent pricing for tax preparation and bookkeeping services in North Port, Venice, Port Charlotte FL. Tax returns from $50. Free consultation. No hidden fees. Call (941) 273-6177."
+      content="Straightforward pricing for tax preparation, bookkeeping, and consulting. Free initial consultation for new clients. Fees are explained before work begins. Call (941) 273-6177."
     />
     <meta
       name="keywords"
-      content="tax preparation prices North Port FL, affordable tax services Venice FL, bookkeeping rates Port Charlotte, tax return cost North Port, CPA fees Florida"
+      content="tax preparation prices North Port FL, affordable tax services Venice FL, bookkeeping rates Port Charlotte, tax return cost North Port, tax preparation fees Florida"
     />
     <meta name="geo.region" content="US-FL" />
     <meta name="geo.placename" content="North Port" />
@@ -27,7 +28,7 @@
     />
     <meta
       property="og:description"
-      content="Transparent, affordable pricing for tax preparation and bookkeeping services in Southwest Florida. Free consultation available."
+      content="Straightforward pricing for tax preparation, bookkeeping, and consulting. Free initial consultation for new clients. Fees are explained before work begins."
     />
     <meta property="og:type" content="website" />
 
@@ -53,9 +54,8 @@
     <link rel="icon" href="./images/favicon.jpg" />
 
     <style>
-      /* Page-specific styles */
       .page-hero {
-        padding: 4rem 0 2rem;
+        padding: 3.5rem 0 2.5rem;
         background: linear-gradient(
           135deg,
           var(--primary-color) 0%,
@@ -67,242 +67,274 @@
       }
 
       .page-hero h1 {
-        color: white;
+        max-width: 16em;
+        margin-left: auto;
+        margin-right: auto;
         margin-bottom: 1rem;
+        color: white;
+        line-height: 1.25;
+        text-wrap: balance;
       }
 
       .page-hero p {
-        font-size: 1.25rem;
-        color: rgba(255, 255, 255, 0.9);
-        max-width: 700px;
+        max-width: 40rem;
         margin: 0 auto;
+        font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.95);
       }
 
-      .guarantee-banner {
-        background: white;
-        padding: 1.5rem;
-        border-radius: 0.75rem;
-        max-width: 800px;
-        margin: 2rem auto 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 1rem;
-        box-shadow: var(--shadow-lg);
+      .pricing-intro {
+        padding: 2.5rem 0 0;
+        text-align: center;
       }
 
-      .guarantee-banner i {
-        font-size: 2rem;
-        color: var(--secondary-mark);
-      }
-
-      .guarantee-text {
-        text-align: left;
-      }
-
-      .guarantee-text strong {
-        display: block;
+      .pricing-intro > .container > p {
+        max-width: 42rem;
+        margin: 0 auto 1.25rem;
         font-size: 1.125rem;
+        line-height: 1.65;
         color: var(--text-primary);
-        margin-bottom: 0.25rem;
       }
 
-      .guarantee-text span {
-        font-size: 0.9375rem;
+      .pricing-callout {
+        display: inline-block;
+        margin: 0;
+        padding: 0.85rem 1.25rem;
+        border: 1px solid var(--secondary-color);
+        border-radius: 0.75rem;
+        background: var(--bg-accent);
+        color: var(--primary-color);
+        font-family: var(--font-heading);
+        font-size: 1.15rem;
+        line-height: 1.4;
+      }
+
+      .pricing-board {
+        padding: 2.75rem 0 4rem;
+      }
+
+      .pricing-category {
+        margin-top: 2.75rem;
+      }
+
+      .pricing-category h2 {
+        margin-bottom: 0.5rem;
+        color: var(--text-primary);
+        font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+      }
+
+      .category-lead {
+        max-width: 46rem;
+        margin-bottom: 1.15rem;
         color: var(--text-secondary);
+        line-height: 1.6;
       }
 
-      .pricing-section {
-        padding: 5rem 0;
-      }
-
-      .pricing-grid {
+      .rate-grid,
+      .split-grid {
         display: grid;
-        gap: 2rem;
-        max-width: 900px;
-        margin: 0 auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
       }
 
-      .price-card {
+      .rate-card,
+      .policy-card,
+      .credit-card,
+      .disclosure-card {
+        min-width: 0;
+        padding: 1.15rem 1.2rem 1.2rem;
+        border: 1px solid var(--border-color);
+        border-radius: 0.9rem;
         background: white;
-        border-radius: 1rem;
-        box-shadow: var(--shadow-lg);
-        overflow: hidden;
-        transition: var(--transition);
+        box-shadow: var(--shadow-sm);
       }
 
-      .price-card:hover {
-        transform: translateY(-5px);
-        box-shadow: var(--shadow-xl);
+      .rate-top,
+      .fee-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.75rem 1rem;
       }
 
-      .price-card-header {
+      .rate-card h3,
+      .policy-card h3,
+      .credit-card h2,
+      .disclosure-card h2 {
+        margin: 0;
+        color: var(--text-primary);
+        font-size: 1.12rem;
+        line-height: 1.35;
+      }
+
+      .rate-card h3 {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .rate-price {
+        margin: 0;
+        color: var(--primary-color);
+        font-family: var(--font-heading);
+        font-size: 1.3rem;
+        font-weight: 700;
+        line-height: 1.2;
+        white-space: nowrap;
+      }
+
+      .rate-card .rate-price,
+      .policy-card .rate-price {
+        margin: 0;
+        color: var(--primary-color);
+      }
+
+      .rate-card p,
+      .policy-card p,
+      .credit-card p,
+      .disclosure-card p {
+        margin: 0.7rem 0 0;
+        color: var(--text-secondary);
+        line-height: 1.6;
+        overflow-wrap: break-word;
+      }
+
+      .fee-list {
+        display: grid;
+        gap: 0.55rem;
+        margin: 0.9rem 0 0;
+      }
+
+      .fee-row span {
+        color: var(--text-primary);
+        font-weight: 600;
+      }
+
+      .policy-note,
+      .pricing-example {
+        padding: 0.75rem 0.85rem;
+        border-radius: 0.6rem;
+        background: var(--bg-secondary);
+        color: var(--text-primary);
+      }
+
+      .policy-card .policy-note,
+      .policy-card .pricing-example {
+        margin-top: 0.75rem;
+        color: var(--text-primary);
+      }
+
+      .book-rates {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+        margin-top: 0.95rem;
+      }
+
+      .book-rate {
+        margin: 0;
+        padding: 0.85rem;
+        border-radius: 0.7rem;
+        background: var(--bg-accent);
+        text-align: center;
+      }
+
+      .policy-card .book-rate {
+        margin: 0;
+      }
+
+      .book-rate span {
+        display: block;
+        margin-bottom: 0.25rem;
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+
+      .book-rate strong {
+        color: var(--primary-color);
+        font-family: var(--font-heading);
+        font-size: 1.35rem;
+        line-height: 1.25;
+      }
+
+      .consult-list {
+        display: grid;
+        gap: 0.85rem;
+      }
+
+      .credit-card,
+      .free-card {
+        border-color: var(--secondary-color);
+        background: var(--bg-accent);
+        box-shadow: var(--shadow-md);
+      }
+
+      .credit-card {
+        margin-top: 1rem;
+      }
+
+      .credit-card h2,
+      .disclosure-card h2 {
+        font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+      }
+
+      .credit-card ul {
+        margin: 0.85rem 0 0;
+        padding-left: 1.2rem;
+      }
+
+      .credit-card li {
+        margin-top: 0.4rem;
+        color: var(--text-primary);
+        line-height: 1.55;
+      }
+
+      .closing-line {
+        margin: 1rem 0 0;
+        color: var(--primary-color);
+        font-family: var(--font-heading);
+        font-size: 1.2rem;
+        line-height: 1.4;
+      }
+
+      .pricing-page .cta {
         background: linear-gradient(
           135deg,
           var(--primary-color) 0%,
           var(--primary-dark) 100%
         );
-        color: white;
-        padding: 2rem;
-        text-align: center;
+        background-attachment: scroll;
       }
 
-      .price-card-header h3 {
-        font-size: 1.5rem;
-        margin-bottom: 0.5rem;
-        color: white;
+      .pricing-page a:focus-visible {
+        outline: 3px solid var(--secondary-ink);
+        outline-offset: 3px;
       }
 
-      .price-card-header p {
-        color: rgba(255, 255, 255, 0.9);
-        margin: 0;
-        font-size: 0.9375rem;
+      .pricing-page .cta a:focus-visible,
+      .pricing-page .btn-nav:focus-visible {
+        outline-color: var(--gold-on-dark);
       }
 
-      .price-card-body {
-        padding: 2rem;
-      }
-
-      .price-item {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1rem 0;
-        border-bottom: 1px solid var(--border-color);
-      }
-
-      .price-item:last-child {
-        border-bottom: none;
-      }
-
-      .price-item-name {
-        flex: 1;
-        color: var(--text-primary);
-        font-weight: 500;
-      }
-
-      .price-item-cost {
-        font-weight: 700;
-        color: var(--primary-color);
-        font-size: 1.125rem;
-        white-space: nowrap;
-        margin-left: 1rem;
-      }
-
-      .price-note {
-        margin-top: 1rem;
-        padding: 1rem;
-        background: var(--bg-accent);
-        border-radius: 0.5rem;
-        font-size: 0.875rem;
-        color: var(--text-secondary);
-        line-height: 1.6;
-      }
-
-      .disclosure-card {
-        background: var(--bg-accent);
-        border-left: 4px solid var(--secondary-mark);
-        padding: 2rem;
-        border-radius: 0.75rem;
-      }
-
-      .disclosure-card h3 {
-        color: var(--text-primary);
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        margin-bottom: 1rem;
-      }
-
-      .disclosure-card i {
-        color: var(--secondary-mark);
-      }
-
-      .disclosure-card p {
-        margin: 0;
-        line-height: 1.7;
-      }
-
-      .value-props {
-        padding: 5rem 0;
-        background: var(--bg-secondary);
-      }
-
-      .value-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 2rem;
-      }
-
-      .value-item {
-        text-align: center;
-        padding: 2rem;
-        background: white;
-        border-radius: 0.75rem;
-        box-shadow: var(--shadow-md);
-      }
-
-      .value-icon {
-        width: 120px;
-        height: 120px;
-        background: var(--bg-accent);
-        color: var(--primary-color);
-        border-radius: 1rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 2rem;
-        margin: 0 auto 1rem;
-        overflow: hidden;
-      }
-
-      .value-icon img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
-
-      .value-item h4 {
-        color: var(--text-primary);
-        margin-bottom: 0.75rem;
-      }
-
-      .value-item p {
-        margin: 0;
-        font-size: 0.9375rem;
-      }
-
-      @media (max-width: 768px) {
+      @media (max-width: 800px) {
         .page-hero {
-          padding: 3rem 0 1.75rem;
+          padding: 2.75rem 0 2rem;
         }
 
-        .guarantee-banner {
-          flex-direction: column;
-          text-align: center;
+        .rate-grid,
+        .split-grid {
+          grid-template-columns: 1fr;
         }
 
-        .guarantee-text {
-          text-align: center;
+        .pricing-category {
+          margin-top: 2.25rem;
         }
+      }
 
-        .pricing-section,
-        .value-props {
-          padding: 3rem 0;
-        }
-
-        .price-card-body {
-          padding: 1.5rem;
-        }
-
-        .price-item {
-          flex-direction: column;
-          align-items: flex-start;
-          gap: 0.5rem;
-        }
-
-        .price-item-cost {
-          margin-left: 0;
+      @media (max-width: 520px) {
+        .book-rates {
+          grid-template-columns: 1fr;
         }
       }
     </style>
@@ -321,11 +353,12 @@
           <ul class="nav-menu">
             <li><a href="./index.html">Home</a></li>
             <li><a href="./services.html">Services</a></li>
-            <li><a href="./about.html">About</a></li>
-            <li><a href="./prices.html">Pricing</a></li>
+            <li><a href="./prices.html" aria-current="page">Pricing</a></li>
             <li>
-              <a href="./tax-learning-library.html">Tax Learning Library</a>
+              <a href="./tax-learning-library.html">Tax Resources</a>
             </li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./contact.html">Contact</a></li>
             <li>
               <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
             </li>
@@ -336,6 +369,8 @@
               src="./images/ayalas-logo.svg"
               alt="Ayala's Taxes and Bookkeeping LLC Logo"
               class="logo-image"
+              width="550"
+              height="150"
             />
           </a>
 
@@ -354,215 +389,292 @@
       <ul>
         <li><a href="./index.html">Home</a></li>
         <li><a href="./services.html">Services</a></li>
+        <li><a href="./prices.html" aria-current="page">Pricing</a></li>
+        <li><a href="./tax-learning-library.html">Tax Resources</a></li>
         <li><a href="./about.html">About</a></li>
-        <li><a href="./prices.html">Pricing</a></li>
-        <li><a href="./tax-learning-library.html">Tax Learning Library</a></li>
         <li><a href="./contact.html">Contact</a></li>
+        <li>
+          <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
+        </li>
       </ul>
     </div>
 
-    <main id="main-content" tabindex="-1">
-    <!-- Page Hero -->
+    <main id="main-content" class="pricing-page" tabindex="-1">
     <section class="page-hero">
       <div class="container">
-        <h1>Transparent, Affordable Pricing</h1>
+        <h1>Transparent &amp; Affordable Pricing</h1>
         <p>
-          No hidden fees. No surprises. Just honest, upfront pricing for quality
-          tax services in North Port and Southwest Florida.
+          Professional tax preparation, bookkeeping, and consulting services
+          for individuals and small businesses.
         </p>
-
-        <div class="guarantee-banner">
-          <i class="fas fa-shield-check"></i>
-          <div class="guarantee-text">
-            <strong>Free Initial Consultation</strong>
-            <span
-              >You'll know your exact invoice amount before we begin any
-              work</span
-            >
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- Pricing Section -->
-    <section class="pricing-section">
+    <section class="pricing-intro" aria-label="Pricing introduction">
       <div class="container">
-        <div class="pricing-grid">
-          <!-- Individual Tax Returns -->
-          <div class="price-card">
-            <div class="price-card-header">
-              <h3>Individual Tax Returns</h3>
-              <p>Professional tax preparation for individuals and families</p>
-            </div>
-            <div class="price-card-body">
-              <div class="price-item">
-                <span class="price-item-name">Standard Tax Return</span>
-                <span class="price-item-cost">$125</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name"
-                  >Single Taxpayer with One W-2 Only</span
-                >
-                <span class="price-item-cost">$75</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name"
-                  >College Taxpayers (Ages 17-23)</span
-                >
-                <span class="price-item-cost">$75</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name">High School Students</span>
-                <span class="price-item-cost">$50</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Additional Forms -->
-          <div class="price-card">
-            <div class="price-card-header">
-              <h3>Additional Forms & Documents</h3>
-              <p>Extra fees for specialized tax forms</p>
-            </div>
-            <div class="price-card-body">
-              <div class="price-item">
-                <span class="price-item-name"
-                  >Investment Statements (Composite Statements)</span
-                >
-                <span class="price-item-cost">$25</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name">K-1 Forms</span>
-                <span class="price-item-cost">$50</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name">Cryptocurrency Statements</span>
-                <span class="price-item-cost">$50 - $100</span>
-              </div>
-              <div class="price-note">
-                <strong>Note on Crypto:</strong> Cryptocurrency statements must
-                be entered in detail, which can be time-consuming. Pricing
-                depends on complexity and time required.
-              </div>
-            </div>
-          </div>
-
-          <!-- Business & Rental -->
-          <div class="price-card">
-            <div class="price-card-header">
-              <h3>Small Business & Rental Properties</h3>
-              <p>Tax services for business owners and landlords</p>
-            </div>
-            <div class="price-card-body">
-              <div class="price-item">
-                <span class="price-item-name">Small Business Tax Portion</span>
-                <span class="price-item-cost">$50 per business</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name">Rental Property Portion</span>
-                <span class="price-item-cost">$25 per unit</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Bookkeeping & Consulting -->
-          <div class="price-card">
-            <div class="price-card-header">
-              <h3>Bookkeeping & Consulting</h3>
-              <p>Ongoing support for your financial needs</p>
-            </div>
-            <div class="price-card-body">
-              <div class="price-item">
-                <span class="price-item-name">Small Business Bookkeeping Services (no software needed; we use our own)</span>
-                <span class="price-item-cost">$40/hour, up to $400 Max</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name"
-                  >Consultation for Existing Clients</span
-                >
-                <span class="price-item-cost">Free</span>
-              </div>
-              <div class="price-item">
-                <span class="price-item-name"
-                  >Consultation for Non-Clients</span
-                >
-                <span class="price-item-cost">$50/hour</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Disclosure -->
-          <div class="disclosure-card">
-            <h3><i class="fas fa-info-circle"></i> Important Disclosure</h3>
-            <p>
-              Prices may increase or decrease depending on the complexity of
-              your tax return. For example, if additional documents are provided
-              after the initial consultation, the price might increase.
-              Conversely, if a document isn't needed, the price may decrease.
-              We'll always discuss any pricing changes with you before
-              proceeding.
-            </p>
-          </div>
-        </div>
+        <p>
+          We believe in straightforward pricing. We'll explain your fees before
+          beginning work, so you understand what you're paying for.
+        </p>
+        <p class="pricing-callout">
+          <strong>Free Initial Consultation for New Clients</strong>
+        </p>
       </div>
     </section>
 
-    <!-- Value Props -->
-    <section class="value-props">
+    <section class="pricing-board" aria-label="Service prices">
       <div class="container">
-        <div class="section-header">
-          <span class="label">Why Choose Us</span>
-          <h2>More Value for Your Money</h2>
-          <p>
-            Get professional tax services with personal attention at honest
-            prices
+        <section class="pricing-category" aria-labelledby="individual-heading">
+          <h2 id="individual-heading">Individual Tax Returns</h2>
+          <div class="rate-grid">
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Standard Tax Return</h3>
+                <p class="rate-price">$125</p>
+              </div>
+              <p>
+                Federal and applicable state income tax preparation for
+                individuals and families. Additional fees may apply for
+                specialized forms or more complex returns.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Single Taxpayer with One W-2</h3>
+                <p class="rate-price">$75</p>
+              </div>
+              <p>
+                Basic tax return preparation for a single taxpayer with one W-2
+                and no additional income sources or complicated tax situations.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>College Taxpayers (Ages 17–23)</h3>
+                <p class="rate-price">$75</p>
+              </div>
+              <p>Discounted tax preparation for qualifying college students.</p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>High School Students</h3>
+                <p class="rate-price">$50</p>
+              </div>
+              <p>
+                Affordable tax preparation for high school students who need to
+                file a tax return.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="pricing-category" aria-labelledby="forms-heading">
+          <h2 id="forms-heading">Additional Forms &amp; Documents</h2>
+          <p class="category-lead">
+            Additional reporting charges when applicable.
           </p>
-        </div>
+          <div class="rate-grid">
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Investment Statements</h3>
+                <p class="rate-price">$25–$50</p>
+              </div>
+              <p>
+                Reporting investment income, dividends, interest, and sales of
+                stocks or other investments. Pricing depends on the number of
+                transactions and complexity.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Schedule K-1</h3>
+                <p class="rate-price">$50</p>
+              </div>
+              <p>
+                Reporting tax information from partnerships, S corporations,
+                trusts, or estates.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Cryptocurrency Reporting</h3>
+                <p class="rate-price">$50–$200</p>
+              </div>
+              <p>
+                Reporting taxable cryptocurrency transactions. Pricing depends
+                on the number of transactions, available records, and
+                complexity.
+              </p>
+            </article>
+          </div>
+        </section>
 
-        <div class="value-grid">
-          <div class="value-item">
-            <div class="value-icon">
-              <img
-                src="./images/pexels-n-voitkevich-6863323.jpg"
-                alt="Free Consultation"
-              />
+        <section class="pricing-category" aria-labelledby="business-heading">
+          <h2 id="business-heading">Small Business &amp; Rental Properties</h2>
+          <div class="split-grid">
+            <article class="policy-card">
+              <h3>Small Business Tax Reporting</h3>
+              <ul class="fee-list">
+                <li class="fee-row">
+                  <span>First business</span>
+                  <strong class="rate-price">$50</strong>
+                </li>
+                <li class="fee-row">
+                  <span>Each additional business</span>
+                  <strong class="rate-price">$25</strong>
+                </li>
+              </ul>
+              <p>
+                Reporting business income and expenses on your individual tax
+                return, such as Schedule C.
+              </p>
+              <p class="policy-note">
+                These charges are in addition to the individual tax return
+                preparation fee.
+              </p>
+              <p class="pricing-example">
+                A taxpayer with two businesses would pay $75 in additional
+                business reporting fees.
+              </p>
+            </article>
+            <article class="policy-card">
+              <div class="rate-top">
+                <h3>Rental Property Reporting</h3>
+                <p class="rate-price">$25 per unit</p>
+              </div>
+              <p>Reporting rental income and expenses.</p>
+              <p class="policy-note">
+                This charge is in addition to the main individual tax return
+                preparation fee.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="pricing-category" aria-labelledby="bookkeeping-heading">
+          <h2 id="bookkeeping-heading">Bookkeeping Services</h2>
+          <article class="policy-card">
+            <h3>Small Business Bookkeeping</h3>
+            <div class="book-rates">
+              <p class="book-rate">
+                <span>Hourly rate</span>
+                <strong>$40 per hour</strong>
+              </p>
+              <p class="book-rate">
+                <span>Maximum</span>
+                <strong>$400 per year</strong>
+              </p>
             </div>
-            <h4>Free Consultation</h4>
             <p>
-              Discuss your needs and get a clear quote before any commitment
+              Bookkeeping services may include recording transactions,
+              categorizing income and expenses, bank reconciliations, and
+              preparing financial reports.
             </p>
+            <p>
+              Clients do not need to purchase bookkeeping software. We use our
+              own.
+            </p>
+          </article>
+        </section>
+
+        <section class="pricing-category" aria-labelledby="consult-heading">
+          <h2 id="consult-heading">Tax Consultation Pricing</h2>
+          <p class="category-lead">
+            These are fixed charges for the listed time ranges.
+          </p>
+          <div class="consult-list">
+            <article class="rate-card free-card">
+              <div class="rate-top">
+                <h3>New Client Initial Consultation</h3>
+                <p class="rate-price">FREE</p>
+              </div>
+              <p>
+                Your initial consultation to discuss tax preparation,
+                bookkeeping services, and pricing is always free.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Other Consultations Under 15 Minutes</h3>
+                <p class="rate-price">FREE</p>
+              </div>
+              <p>
+                Brief tax questions or general guidance are provided at no
+                charge.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>15–30 Minutes</h3>
+                <p class="rate-price">$25</p>
+              </div>
+              <p>Tax consultation of 15 to 30 minutes.</p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>31–60 Minutes</h3>
+                <p class="rate-price">$50</p>
+              </div>
+              <p>
+                Tax consultation requiring more than 30 minutes, up to one
+                hour.
+              </p>
+            </article>
+            <article class="rate-card">
+              <div class="rate-top">
+                <h3>Existing Client Consultation</h3>
+                <p class="rate-price">FREE</p>
+              </div>
+              <p>
+                Includes reviewing tax results, explaining refunds or balances
+                due, answering questions about completed returns, and providing
+                basic tax planning suggestions for the year.
+              </p>
+            </article>
           </div>
 
-          <div class="value-item">
-            <div class="value-icon">
-              <img
-                src="./images/pexels-karola-g-7680380.jpg"
-                alt="No Hidden Fees"
-              />
-            </div>
-            <h4>No Hidden Fees</h4>
-            <p>Transparent pricing with no surprises or hidden charges</p>
-          </div>
+          <article class="credit-card" aria-labelledby="credit-heading">
+            <h2 id="credit-heading">Consultation Fees Credited Toward Services</h2>
+            <p>
+              If you decide to hire Ayala's Taxes &amp; Bookkeeping LLC
+              following a paid consultation, the amount you paid for that
+              consultation will be credited toward your final service invoice.
+            </p>
+            <ul>
+              <li>
+                $25 consultation + $125 tax preparation = $100 remaining
+                balance.
+              </li>
+              <li>
+                $50 consultation + $125 tax preparation = $75 remaining
+                balance.
+              </li>
+            </ul>
+            <p>
+              You are not charged twice for the consultation when you proceed
+              with our services.
+            </p>
+          </article>
+        </section>
 
-          <div class="value-item">
-            <div class="value-icon">
-              <img src="./images/megrad.jpg" alt="Expert Service" />
-            </div>
-            <h4>Expert Service</h4>
-            <p>Master's degree in Accounting, with experience since 2014</p>
-          </div>
-
-          <div class="value-item">
-            <div class="value-icon">
-              <img
-                src="./images/manager-8405057_1280.jpg"
-                alt="Personalized Support"
-              />
-            </div>
-            <h4>Personalized Support</h4>
-            <p>Work directly with the owner for attentive, friendly service</p>
-          </div>
-        </div>
+        <section class="pricing-category" aria-labelledby="disclosure-heading">
+          <article class="disclosure-card">
+            <h2 id="disclosure-heading">Important Pricing Information</h2>
+            <p>
+              Listed fees are based on the type of service and complexity of
+              the work required.
+            </p>
+            <p>
+              Additional forms, multiple income sources, extensive transactions,
+              missing documents, or specialized tax reporting may result in
+              additional charges.
+            </p>
+            <p>Applicable fees will be discussed before beginning the work.</p>
+            <p class="closing-line">
+              <strong>Clear pricing. Personalized service. No hidden fees.</strong>
+            </p>
+          </article>
+        </section>
       </div>
     </section>
 
@@ -572,8 +684,8 @@
         <div class="cta-content">
           <h2>Ready to Get Started?</h2>
           <p>
-            Schedule your free consultation to discuss your tax needs and get a
-            personalized quote.
+            Contact Ayala's Taxes &amp; Bookkeeping LLC for your free initial
+            consultation.
           </p>
           <div class="cta-buttons">
             <a href="./contact.html" class="btn btn-primary btn-lg">
@@ -614,6 +726,8 @@
                 src="./images/ayalas-logo.svg"
                 alt="Ayala's Taxes and Bookkeeping LLC Logo"
                 class="footer-logo-image"
+                width="550"
+                height="150"
               />
             </div>
             <p>
@@ -621,20 +735,10 @@
               Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
               Services also available nationwide remotely.
             </p>
-            <div class="social-links">
-              <a
-                href="https://www.facebook.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Follow us on Facebook"
-              >
-                <i class="fab fa-facebook"></i>
-              </a>
-            </div>
           </div>
 
           <div class="footer-col">
-            <h4>Quick Links</h4>
+            <h2>Quick Links</h2>
             <ul>
               <li><a href="./index.html">Home</a></li>
               <li><a href="./services.html">Services</a></li>
@@ -645,7 +749,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Our Services</h4>
+            <h2>Our Services</h2>
             <ul>
               <li><a href="./services.html">Tax Preparation</a></li>
               <li><a href="./services.html">Small Business Taxes</a></li>
@@ -655,7 +759,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Contact Us</h4>
+            <h2>Contact Us</h2>
             <ul class="contact-info">
               <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
               <li>
@@ -681,7 +785,7 @@
 
         <div class="footer-bottom">
           <p>
-            &copy; 2025 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+            &copy; 2026 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
           <p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
