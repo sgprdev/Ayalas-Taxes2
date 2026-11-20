@@ -1,59 +1,41 @@
 <!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="canonical" href="https://ayalastaxesandbookkeeping.com/services.html" />
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="preload" as="image" href="./images/audience-business.webp" fetchpriority="high"/>
+<!-- SEO Meta Tags -->
+<title>Tax &amp; Bookkeeping Services | North Port, FL</title>
+<meta content="Individual and business tax preparation, bookkeeping, and consulting in North Port, Venice, Port Charlotte, Englewood, and Punta Gorda. Call (941) 273-6177." name="description"/>
+<meta content="tax services North Port FL, bookkeeping Venice FL, individual tax preparation Port Charlotte, small business taxes Englewood, tax planning Punta Gorda, professional bookkeeping Florida" name="keywords"/>
+<meta content="US-FL" name="geo.region"/>
+<meta content="North Port" name="geo.placename"/>
+<!-- Open Graph Tags -->
+<meta content="Tax &amp; Bookkeeping Services | North Port, FL" property="og:title"/>
+<meta content="Individual and business tax preparation, bookkeeping, and consulting in North Port, Venice, Port Charlotte, Englewood, and Punta Gorda. Call (941) 273-6177." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://ayalastaxesandbookkeeping.com/services.html" property="og:url"/>
+<meta content="https://ayalastaxesandbookkeeping.com/images/og-share.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="Ayala's Taxes and Bookkeeping LLC logo" property="og:image:alt"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Ayala's Taxes and Bookkeeping LLC" property="og:site_name"/>
+<!-- Fonts -->
 
-    <!-- SEO Meta Tags -->
-    <title>
-      Tax & Bookkeeping Services North Port FL | Individual & Business Tax Prep
-      | Ayala's Taxes
-    </title>
-    <meta
-      name="description"
-      content="Professional tax preparation, bookkeeping, and consulting services in North Port, Venice, Port Charlotte, Englewood & Punta Gorda FL. Individual taxes, business taxes, professional bookkeeping. Call (941) 273-6177."
-    />
-    <meta
-      name="keywords"
-      content="tax services North Port FL, bookkeeping Venice FL, individual tax preparation Port Charlotte, small business taxes Englewood, tax planning Punta Gorda, professional bookkeeping Florida"
-    />
-    <meta name="geo.region" content="US-FL" />
-    <meta name="geo.placename" content="North Port" />
 
-    <!-- Open Graph Tags -->
-    <meta
-      property="og:title"
-      content="Tax & Bookkeeping Services - Ayala's Taxes North Port, FL"
-    />
-    <meta
-      property="og:description"
-      content="Complete tax preparation and bookkeeping services for individuals and businesses in Southwest Florida."
-    />
-    <meta property="og:type" content="website" />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
+<!-- Icons -->
 
-    <!-- Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="./css/styles.css" />
-    <link rel="icon" href="./images/favicon.jpg" />
-
-    <style>
+<!-- Stylesheet -->
+<link href="./css/styles.css" rel="stylesheet"/>
+<link href="./images/favicon.ico" rel="icon" sizes="any"/>
+<link href="./images/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="./images/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="./images/apple-touch-icon.png" rel="apple-touch-icon"/>
+<style>
       .page-hero {
         padding: 4rem 0 2rem;
         background: linear-gradient(
@@ -86,460 +68,405 @@
         padding: 5rem 0;
         background: var(--bg-secondary);
       }
+
+      /* Services page only: two equal cards per row on desktop and tablet. */
+      .services-page .services .services-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        align-items: stretch;
+      }
+
+      .services-page .services .service-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-width: 0;
+      }
+
+      .services-page .services .service-img {
+        height: 200px;
+        flex-shrink: 0;
+        overflow: hidden;
+      }
+
+      .services-page .services .service-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .services-page .services .service-content {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+      }
+
+      .services-page .services .service-link {
+        margin-top: auto;
+        align-self: flex-start;
+      }
+
+      @media (max-width: 767px) {
+        .services-page .services .services-grid {
+          grid-template-columns: 1fr;
+        }
+      }
     </style>
-  </head>
-  <body>
-    <!-- Navigation -->
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <nav class="navbar" aria-label="Main">
-      <div class="container">
-        <div class="nav-wrapper">
-          <div class="nav-brand">
-            <p class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</p>
-            <span class="location-badge">North Port, FL</span>
-          </div>
-
-          <ul class="nav-menu">
-            <li><a href="./index.html">Home</a></li>
-            <li><a href="./services.html" aria-current="page">Services</a></li>
-            <li><a href="./prices.html">Pricing</a></li>
-            <li>
-              <a href="./tax-learning-library.html">Tax Resources</a>
-            </li>
-            <li><a href="./about.html">About</a></li>
-            <li><a href="./contact.html">Contact</a></li>
-            <li>
-              <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
-            </li>
-          </ul>
-
-          <a href="./index.html" class="logo">
-            <img
-              src="./images/ayalas-logo.svg"
-              alt="Ayala's Taxes and Bookkeeping LLC Logo"
-              class="logo-image"
-              width="550"
-              height="150"
-            />
-          </a>
-
-          <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-            <i class="fas fa-bars"></i>
-          </button>
-        </div>
-      </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobile-menu" inert>
-      <button class="mobile-close" aria-label="Close mobile menu">
-        <i class="fas fa-times"></i>
-      </button>
-      <ul>
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./services.html" aria-current="page">Services</a></li>
-        <li><a href="./prices.html">Pricing</a></li>
-        <li><a href="./tax-learning-library.html">Tax Resources</a></li>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-        <li>
-          <a href="./contact.html" class="btn-nav">Get Free Consultation</a>
-        </li>
-      </ul>
-    </div>
-
-    <main id="main-content" tabindex="-1">
-    <!-- Page Hero -->
-    <section class="page-hero">
-      <div class="container">
-        <h1>Our Tax & Bookkeeping Services</h1>
-        <p>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "name": "Ayala's Taxes and Bookkeeping LLC",
+  "image": "https://ayalastaxesandbookkeeping.com/images/ayalas-new-logo.png",
+  "@id": "https://ayalastaxesandbookkeeping.com/#business",
+  "url": "https://ayalastaxesandbookkeeping.com/",
+  "telephone": ["+1-845-428-0025", "+1-941-273-6177"],
+  "email": "ayalastaxes@hotmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "North Port",
+    "addressRegion": "FL",
+    "postalCode": "34288",
+    "addressCountry": "US"
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "David Ayala-Irizarry",
+    "jobTitle": "Owner",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "SUNY New Paltz"},
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "degree",
+      "name": "MBA in Accounting"
+    }
+  }
+}</script><link href="https://ayalastaxesandbookkeeping.com/services.html" rel="canonical"/><link href="./css/redesign.css" rel="stylesheet"/></head>
+<body class="services-page">
+<!-- Navigation -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav aria-label="Main" class="navbar">
+<div class="container">
+<div class="nav-wrapper">
+<div class="nav-brand">
+<p class="company-name-nav">Ayala's Taxes and Bookkeeping LLC</p>
+<span class="location-badge">North Port, FL</span>
+</div>
+<ul class="nav-menu">
+<li><a href="./index.html">Home</a></li>
+<li><a aria-current="page" href="./services.html">Services</a></li>
+<li><a href="./prices.html">Pricing</a></li>
+<li>
+<a href="./tax-learning-library.html">Tax Resources</a>
+</li>
+<li><a href="./about.html">About</a></li>
+<li><a href="./contact.html">Contact</a></li>
+<li>
+<a class="btn-nav" href="./contact.html">Get Free Consultation</a>
+</li>
+</ul>
+<a class="logo" href="./index.html">
+<img alt="Ayala's Taxes and Bookkeeping LLC Logo" class="logo-image" decoding="async" height="324" sizes="(max-width: 600px) 205px, 228px" src="./images/ayalas-new-logo.png" srcset="./images/ayalas-new-logo-800.webp 800w, ./images/ayalas-new-logo.png 1000w" width="1000"/>
+</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="mobile-toggle">Menu</button>
+</div>
+</div>
+</nav>
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" inert="">
+<button aria-label="Close mobile menu" class="mobile-close">Close menu</button>
+<ul>
+<li><a href="./index.html">Home</a></li>
+<li><a aria-current="page" href="./services.html">Services</a></li>
+<li><a href="./prices.html">Pricing</a></li>
+<li><a href="./tax-learning-library.html">Tax Resources</a></li>
+<li><a href="./about.html">About</a></li>
+<li><a href="./contact.html">Contact</a></li>
+<li>
+<a class="btn-nav" href="./contact.html">Get Free Consultation</a>
+</li>
+</ul>
+</div>
+<main id="main-content" tabindex="-1">
+<!-- Page Hero -->
+<section class="page-hero">
+<div class="container">
+<h1>Our Tax &amp; Bookkeeping Services</h1>
+<p>
           Comprehensive tax preparation and accounting solutions for individuals
           and businesses throughout North Port, Venice, Port Charlotte,
           Englewood, and Punta Gorda, Florida.
         </p>
-      </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services">
-      <div class="container">
-        <div class="section-header">
-          <span class="label">What We Offer</span>
-          <h2>Professional Tax & Accounting Services</h2>
-          <p>
+</div>
+</section>
+<!-- Services Section -->
+<section class="services">
+<div class="container">
+<div class="section-header">
+<span class="label">What We Offer</span>
+<h2>Professional Tax &amp; Accounting Services</h2>
+<p>
             Expert services tailored to meet your individual and business needs
             in Southwest Florida
           </p>
-        </div>
-
-        <div class="services-grid">
-          <div class="service-card">
-            <div class="service-img">
-              <img
-                src="./images/kelly-sikkema-SiOW0btU0zk-unsplash.jpg"
-                alt=""
-                width="3712"
-                height="5568"
-              />
-            </div>
-            <div class="service-content">
-              <h3>Individual Tax Preparation</h3>
-              <p>
+</div>
+<div class="services-grid">
+<div class="service-card">
+<div class="service-img">
+<img alt="" decoding="async" height="800" sizes="(max-width: 767px) calc(100vw - 38px), 588px" src="./images/service-individual-tax.webp" srcset="./images/service-individual-tax-720.webp 720w, ./images/service-individual-tax.webp 1200w" width="1200"/>
+</div>
+<div class="service-content">
+<h3>Individual Tax Preparation</h3>
+<p>
                 Expert tax preparation for North Port area residents and clients
                 nationwide. We maximize your deductions, ensure IRS compliance,
                 and make tax season stress-free.
               </p>
-              <ul>
-                <li><i class="fas fa-check"></i> Personal Tax Returns</li>
-                <li><i class="fas fa-check"></i> W-2 & 1099 Processing</li>
-                <li><i class="fas fa-check"></i> E-Filing Available</li>
-                <li><i class="fas fa-check"></i> Deduction Maximization</li>
-                <li>
-                  <i class="fas fa-check"></i> Investment Income Reporting
+<ul>
+<li> Personal Tax Returns</li>
+<li> W-2 &amp; 1099 Processing</li>
+<li> E-Filing Available</li>
+<li> Deduction Maximization</li>
+<li>
+ Investment Income Reporting
                 </li>
-                <li>
-                  <i class="fas fa-check"></i> Cryptocurrency Tax Reporting
+<li>
+ Cryptocurrency Tax Reporting
                 </li>
-              </ul>
-              <a href="./contact.html" class="service-link"
-                >Get Started <span class="visually-hidden">with individual tax preparation</span><i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-img">
-              <img
-                src="./images/switzerland-670177_1280.jpg"
-                alt=""
-                width="853"
-                height="1280"
-              />
-            </div>
-            <div class="service-content">
-              <h3>Small Business Taxes</h3>
-              <p>
+</ul>
+<a class="service-link" href="./contact.html">Get Started <span class="visually-hidden">with individual tax preparation</span></a>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img">
+<img alt="" decoding="async" height="800" loading="lazy" sizes="(max-width: 767px) calc(100vw - 38px), 588px" src="./images/service-small-business.webp" srcset="./images/service-small-business-720.webp 720w, ./images/service-small-business.webp 1200w" width="1200"/>
+</div>
+<div class="service-content">
+<h3>Small Business Taxes</h3>
+<p>
                 Specialized tax services for North Port area small businesses
                 and remote clients nationwide. Strategic planning to minimize
                 tax liability and grow your business.
               </p>
-              <ul>
-                <li><i class="fas fa-check"></i> Business Tax Returns</li>
-                <li><i class="fas fa-check"></i> Quarterly Tax Estimates</li>
-                <li><i class="fas fa-check"></i> Tax Strategy Planning</li>
-                <li><i class="fas fa-check"></i> New Business Guidance</li>
-                <li><i class="fas fa-check"></i> Rental Property Returns</li>
-                <li><i class="fas fa-check"></i> Multi-State Filing</li>
-              </ul>
-              <a href="./contact.html" class="service-link"
-                >Get Started <span class="visually-hidden">with small business taxes</span><i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-img">
-              <img
-                src="./images/pexels-cottonbro-5920940.jpg"
-                alt=""
-                width="5214"
-                height="6517"
-              />
-            </div>
-            <div class="service-content">
-              <h3>Bookkeeping Services</h3>
-              <p>
+<ul>
+<li> Business Tax Returns</li>
+<li> Quarterly Tax Estimates</li>
+<li> Tax Strategy Planning</li>
+<li> New Business Guidance</li>
+<li> Rental Property Returns</li>
+<li> Multi-State Filing</li>
+</ul>
+<a class="service-link" href="./contact.html">Get Started <span class="visually-hidden">with small business taxes</span></a>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img">
+<img alt="" decoding="async" height="1400" loading="lazy" src="./images/service-bookkeeping.webp" width="933"/>
+</div>
+<div class="service-content">
+<h3>Bookkeeping Services</h3>
+<p>
                 Professional bookkeeping for North Port area businesses and
                 remote clients nationwide. You don't need any software. We use
                 our own.
               </p>
-              <ul>
-                <li><i class="fas fa-check"></i> Transaction Recording</li>
-                <li><i class="fas fa-check"></i> Bank Reconciliation</li>
-                <li><i class="fas fa-check"></i> Financial Reports</li>
-                <li><i class="fas fa-check"></i> We Use Our Own Software</li>
-                <li>
-                  <i class="fas fa-check"></i> Accounts Payable/Receivable
+<ul>
+<li> Transaction Recording</li>
+<li> Bank Reconciliation</li>
+<li> Financial Reports</li>
+<li> We Use Our Own Software</li>
+<li>
+ Accounts Payable/Receivable
                 </li>
-              </ul>
-              <a href="./contact.html" class="service-link"
-                >Get Started <span class="visually-hidden">with bookkeeping services</span><i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-img">
-              <img
-                src="./images/planner-4233900_1280.jpg"
-                alt=""
-                width="853"
-                height="1280"
-              />
-            </div>
-            <div class="service-content">
-              <h3>Tax Planning & Consulting</h3>
-              <p>
+</ul>
+<a class="service-link" href="./contact.html">Get Started <span class="visually-hidden">with bookkeeping services</span></a>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img">
+<img alt="" decoding="async" height="801" loading="lazy" sizes="(max-width: 767px) calc(100vw - 38px), 588px" src="./images/service-tax-planning.webp" srcset="./images/service-tax-planning-720.webp 720w, ./images/service-tax-planning.webp 1200w" width="1200"/>
+</div>
+<div class="service-content">
+<h3>Tax Planning &amp; Consulting</h3>
+<p>
                 Proactive tax planning for North Port area clients and remote
                 clients nationwide. Get strategic advice to reduce future tax
                 burdens and make smart financial decisions.
               </p>
-              <ul>
-                <li><i class="fas fa-check"></i> Future Tax Projections</li>
-                <li><i class="fas fa-check"></i> Retirement Planning</li>
-                <li><i class="fas fa-check"></i> Withholding Analysis</li>
-                <li><i class="fas fa-check"></i> Business Tax Strategy</li>
-                <li><i class="fas fa-check"></i> Year-End Tax Planning</li>
-                <li>
-                  <i class="fas fa-check"></i> Free Consultation for Clients
+<ul>
+<li> Future Tax Projections</li>
+<li> Retirement Planning</li>
+<li> Withholding Analysis</li>
+<li> Business Tax Strategy</li>
+<li> Year-End Tax Planning</li>
+<li>
+ Free Consultation for Clients
                 </li>
-              </ul>
-              <a href="./contact.html" class="service-link"
-                >Get Started <span class="visually-hidden">with tax planning and consulting</span><i class="fas fa-arrow-right"></i
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Service Areas -->
-    <section class="service-areas">
-      <div class="container">
-        <div class="section-header">
-          <span class="label">Service Areas</span>
-          <h2>Proudly Serving Southwest Florida</h2>
-          <p>
+</ul>
+<a class="service-link" href="./contact.html">Get Started <span class="visually-hidden">with tax planning and consulting</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Areas -->
+<section class="service-areas">
+<div class="container">
+<div class="section-header">
+<span class="label">Service Areas</span>
+<h2>Proudly Serving Southwest Florida</h2>
+<p>
             Expert tax and bookkeeping services throughout the North Port region
             and beyond
           </p>
-        </div>
-
-        <div class="areas-grid">
-          <div class="area-card">
-            <div class="area-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113618.82847851563!2d-82.30840737246094!3d27.044214543769443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88c33f15a7ec1101%3A0x1e7e47d000d3b5dd!2sNorth%20Port%2C%20FL!5e0!3m2!1sen!2sus!4v1734480000000!5m2!1sen!2sus"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Map of North Port, Florida"
-              >
-              </iframe>
-            </div>
-            <h3>North Port, FL</h3>
-            <p>
+</div>
+<div class="areas-grid">
+<div class="area-card">
+<h3>North Port, FL</h3>
+<p>
               Our home base. All services available in-person and remotely for
               North Port residents and businesses.
             </p>
-          </div>
-          <div class="area-card">
-            <div class="area-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56758.53987456842!2d-82.4516667!3d27.0997687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88c337dc1e2e6477%3A0x3e5f4bc8605ea474!2sVenice%2C%20FL!5e0!3m2!1sen!2sus!4v1734480000001!5m2!1sen!2sus"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Map of Venice, Florida"
-              >
-              </iframe>
-            </div>
-            <h3>Venice, FL</h3>
-            <p>
+</div>
+<div class="area-card">
+<h3>Venice, FL</h3>
+<p>
               All tax preparation, bookkeeping, and consulting services
               available for Venice area clients.
             </p>
-          </div>
-          <div class="area-card">
-            <div class="area-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113709.25858475733!2d-82.16151037251713!3d26.976150844065814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88db45e3d7c6fa77%3A0xc1a3ebc70b88802a!2sPort%20Charlotte%2C%20FL!5e0!3m2!1sen!2sus!4v1734480000002!5m2!1sen!2sus"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Map of Port Charlotte, Florida"
-              >
-              </iframe>
-            </div>
-            <h3>Port Charlotte, FL</h3>
-            <p>
+</div>
+<div class="area-card">
+<h3>Port Charlotte, FL</h3>
+<p>
               Complete tax and bookkeeping services for Port Charlotte residents
               and businesses.
             </p>
-          </div>
-          <div class="area-card">
-            <div class="area-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56838.68950956889!2d-82.38285067!3d26.9606842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88db3fa5e1ae43e5%3A0x1a6a9c8d8f8c4d5e!2sEnglewood%2C%20FL!5e0!3m2!1sen!2sus!4v1734480000003!5m2!1sen!2sus"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Map of Englewood, Florida"
-              >
-              </iframe>
-            </div>
-            <h3>Englewood, FL</h3>
-            <p>
+</div>
+<div class="area-card">
+<h3>Englewood, FL</h3>
+<p>
               All tax services available for Englewood families and business
               owners.
             </p>
-          </div>
-          <div class="area-card">
-            <div class="area-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56723.08756453421!2d-82.07791337!3d26.9297885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88db40e10c8d9f2b%3A0xc8e5c8e5c8e5c8e5!2sPunta%20Gorda%2C%20FL!5e0!3m2!1sen!2sus!4v1734480000004!5m2!1sen!2sus"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Map of Punta Gorda, Florida"
-              >
-              </iframe>
-            </div>
-            <h3>Punta Gorda, FL</h3>
-            <p>
+</div>
+<div class="area-card">
+<h3>Punta Gorda, FL</h3>
+<p>
               Complete tax preparation, bookkeeping, and consulting services for
               Punta Gorda area.
             </p>
-          </div>
-          <div class="area-card">
-            <div class="area-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20000000!2d-95.712891!3d37.09024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2sus!4v1734488000000!5m2!1sen!2sus"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Map of United States - Nationwide Services"
-              >
-              </iframe>
-            </div>
-            <h3>Remote Services - Nationwide</h3>
-            <p>
+</div>
+<div class="area-card">
+<h3>Remote Services - Nationwide</h3>
+<p>
               All services available remotely to clients anywhere in the United
               States with electronic document exchange.
             </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-      <div class="container">
-        <div class="cta-content">
-          <h2>Ready to Get Started?</h2>
-          <p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="cta">
+<div class="container">
+<div class="cta-content">
+<h2>Ready to Get Started?</h2>
+<p>
             Schedule your free consultation today and let us handle your tax
             needs.
           </p>
-          <div class="cta-buttons">
-            <a href="./contact.html" class="btn btn-primary btn-lg">
-              <i class="fas fa-calendar-check"></i>
+<div class="cta-buttons">
+<a class="btn btn-primary btn-lg" href="./contact.html">
+
               Get Free Consultation
             </a>
-            <a href="./prices.html" class="btn btn-outline btn-lg">
-              <i class="fas fa-tag"></i>
+<a class="btn btn-outline btn-lg" href="./prices.html">
+
               View Pricing
             </a>
-          </div>
-          <div class="cta-contact">
-            <a href="tel:845-428-0025">
-              <i class="fas fa-phone"></i> Call or Text: (845) 428-0025
+</div>
+<div class="cta-contact">
+<a href="tel:845-428-0025">
+ Call or Text: (845) 428-0025
             </a>
-            <span class="divider">|</span>
-            <a href="tel:941-273-6177">
-              <i class="fas fa-phone"></i> (941) 273-6177
+<span class="divider">|</span>
+<a href="tel:941-273-6177">
+ (941) 273-6177
             </a>
-            <span class="divider">|</span>
-            <a href="mailto:ayalastaxes@hotmail.com">
-              <i class="fas fa-envelope"></i> ayalastaxes@hotmail.com
+<span class="divider">|</span>
+<a href="mailto:ayalastaxes@hotmail.com">
+ ayalastaxes@hotmail.com
             </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-top">
-          <div class="footer-col">
-            <div class="footer-logo">
-              <img
-                src="./images/ayalas-logo.svg"
-                alt="Ayala's Taxes and Bookkeeping LLC Logo"
-                class="footer-logo-image"
-                width="550"
-                height="150"
-              />
-            </div>
-            <p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="footer-top">
+<div class="footer-col">
+<div class="footer-logo">
+<img alt="Ayala's Taxes and Bookkeeping LLC Logo" class="footer-logo-image" decoding="async" height="324" loading="lazy" sizes="240px" src="./images/ayalas-new-logo.png" srcset="./images/ayalas-new-logo-800.webp 800w, ./images/ayalas-new-logo.png 1000w" width="1000"/>
+</div>
+<p>
               Professional tax preparation and bookkeeping services for North
               Port, Venice, Port Charlotte, Englewood, and Punta Gorda, Florida.
               Services also available nationwide remotely.
             </p>
-          </div>
-
-          <div class="footer-col">
-            <h2>Quick Links</h2>
-            <ul>
-              <li><a href="./index.html">Home</a></li>
-              <li><a href="./services.html">Services</a></li>
-              <li><a href="./about.html">About Us</a></li>
-              <li><a href="./prices.html">Pricing</a></li>
-              <li><a href="./contact.html">Contact</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h2>Our Services</h2>
-            <ul>
-              <li><a href="./services.html">Tax Preparation</a></li>
-              <li><a href="./services.html">Small Business Taxes</a></li>
-              <li><a href="./services.html">Tax Planning</a></li>
-              <li><a href="./services.html">Bookkeeping</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h2>Contact Us</h2>
-            <ul class="contact-info">
-              <li><i class="fas fa-user"></i> David Ayala-Irizarry</li>
-              <li>
-                <i class="fas fa-map-marker-alt"></i> North Port, FL 34288
+</div>
+<div class="footer-col">
+<h2>Quick Links</h2>
+<ul>
+<li><a href="./index.html">Home</a></li>
+<li><a href="./services.html">Services</a></li>
+<li><a href="./about.html">About Us</a></li>
+<li><a href="./prices.html">Pricing</a></li>
+<li><a href="./contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2>Our Services</h2>
+<ul>
+<li><a href="./services.html">Tax Preparation</a></li>
+<li><a href="./services.html">Small Business Taxes</a></li>
+<li><a href="./services.html">Tax Planning</a></li>
+<li><a href="./services.html">Bookkeeping</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2>Contact Us</h2>
+<ul class="contact-info">
+<li> David Ayala-Irizarry</li>
+<li>
+ North Port, FL 34288
               </li>
-              <li>
-                <i class="fas fa-phone"></i>
-                <a href="tel:845-428-0025">(845) 428-0025</a>
-              </li>
-              <li>
-                <i class="fas fa-phone"></i>
-                <a href="tel:941-273-6177">(941) 273-6177</a>
-              </li>
-              <li>
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:ayalastaxes@hotmail.com"
-                  >ayalastaxes@hotmail.com</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
+<li>
 
-        <div class="footer-bottom">
-          <p>
-            &copy; 2026 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
+<a href="tel:845-428-0025">(845) 428-0025</a>
+</li>
+<li>
+
+<a href="tel:941-273-6177">(941) 273-6177</a>
+</li>
+<li>
+
+<a href="mailto:ayalastaxes@hotmail.com">ayalastaxes@hotmail.com</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>
+            © 2026 Ayala's Taxes and Bookkeeping LLC. All rights reserved.
           </p>
-          <p class="service-areas-text">
+<p class="service-areas-text">
             Proudly serving North Port, Venice, Port Charlotte, Englewood, Punta
             Gorda, and surrounding Southwest Florida communities
           </p>
-        </div>
-      </div>
-    </footer>
-
-    <script src="./js/script.js"></script>
-  </body>
+</div>
+</div>
+</footer>
+<script src="./js/script.js"></script>
+</body>
 </html>

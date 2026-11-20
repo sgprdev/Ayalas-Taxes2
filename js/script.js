@@ -87,6 +87,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
+    window.addEventListener('resize', () => { if (window.innerWidth > 980 && mobileMenu.classList.contains('active')) closeMenu(false); });
     mobileClose.addEventListener('click', function () {
         closeMenu(true);
     });
@@ -182,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduceMotion) return;
 
-    const animateElements = document.querySelectorAll('.service-card, .area-card, .why-item');
+    const animateElements = []; // Static cards in this visual draft.
 
     animateElements.forEach(el => {
         el.style.opacity = '0';
@@ -211,27 +212,3 @@ document.addEventListener('DOMContentLoaded', syncScrollableTables);
 window.addEventListener('load', syncScrollableTables);
 window.addEventListener('resize', syncScrollableTables);
 
-// ===================================
-// FORM VALIDATION & HANDLING
-// ===================================
-const contactForm = document.querySelector('.contact-form');
-
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        // Basic validation is handled by HTML5 required attributes
-        // Additional validation can be added here if needed
-        
-        // Show loading state
-        const submitBtn = this.querySelector('button[type="submit"]');
-        const originalText = submitBtn.innerHTML;
-        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-        submitBtn.disabled = true;
-        
-        // Formspree will handle the actual submission
-        // Reset button after a delay (in case of error)
-        setTimeout(function() {
-            submitBtn.innerHTML = originalText;
-            submitBtn.disabled = false;
-        }, 3000);
-    });
-}
