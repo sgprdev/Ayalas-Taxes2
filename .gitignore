@@ -1,0 +1,86 @@
+# Ayala's Taxes & Bookkeeping — local and internal files
+# This keeps those files out of Git. It does not control Hostinger.
+# Hostinger publishes what is committed to this repository.
+# Do not ignore the public site: HTML, CSS, JavaScript, images,
+# .htaccess, robots.txt, or sitemap.xml.
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Editor and tool files
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node dependencies and installer logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+logs/
+
+# Temporary files and local exports
+*.tmp
+*.temp
+tmp/
+temp/
+exports/
+
+# Backups, archives, and database dumps
+*.bak
+*.old
+*.orig
+*.sql
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.gz
+*.7z
+*backup*/
+*-backup/
+deployment-cleanup-backup-*/
+
+# Local test output
+coverage/
+test-results/
+playwright-report/
+/screenshots/
+
+# Private client material and drafts
+/private/
+/clients/
+/client-data/
+/drafts/
+/notes/
+
+# Internal documentation. This site has no public Markdown pages.
+# A Markdown file committed here would be public on GitHub.
+/docs/
+*.md
