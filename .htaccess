@@ -1,0 +1,51 @@
+# Ayala's Taxes and Bookkeeping LLC
+# Local security configuration for Hostinger (Apache / LiteSpeed).
+# These headers are not active until this file is deployed. Hostinger's edge
+# already returns Content-Security-Policy: upgrade-insecure-requests.
+
+# Hostinger already redirects HTTP to HTTPS and returns 403 for directory
+# URLs. Options -Indexes keeps listing off if that platform default changes.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Keep repository metadata unreachable if a deploy ever uploads it.
+  # Does not match robots.txt, sitemap.xml, or .well-known.
+  RewriteRule "(^|/)\.(git|svn|hg)(/|$)" - [F,L]
+
+  # Preferred host: https://ayalastaxesandbookkeeping.com
+  # No HTTP-to-HTTPS rule here. Hostinger hCDN already sends that 301,
+  # including the path and query string. A second rule can loop when TLS
+  # ends at the CDN and the origin still sees HTTP.
+  RewriteCond %{HTTP_HOST} ^www\.ayalastaxesandbookkeeping\.com$ [NC]
+  RewriteRule ^ https://ayalastaxesandbookkeeping.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+<IfModule mod_authz_core.c>
+  # Dotfiles (.htaccess, .env, .git files reached directly).
+  <FilesMatch "^\.">
+    Require all denied
+  </FilesMatch>
+
+  # Backups and development leftovers. Does not match HTML, CSS, JS,
+  # images, robots.txt, or sitemap.xml.
+  <FilesMatch "(?i)\.(bak|old|orig|log|sql|sqlite|env|ini|config|ya?ml|md|zip|tar|gz|7z|psd|ai|swp|dist)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # fullscreen is left at the browser default so the Contact map can still use allowfullscreen.
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  # 30 days. No includeSubDomains and no preload: ftp, autoconfig, and
+  # autodiscover exist and were not verified on HTTPS.
+  Header always set Strict-Transport-Security "max-age=2592000"
+
+  # Report-only. Enforcing this policy would block the inline scripts and
+  # style attributes already used by the pages. Review the browser console
+  # after deploy before replacing this with Content-Security-Policy.
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'self' https://www.google.com; upgrade-insecure-requests"
+</IfModule>

@@ -9,3 +9,6 @@ body{font:16px/1.65 var(--font-primary);color:var(--ink);overflow-x:visible}h1,h
 @media(max-width:1200px){.nav-menu a{padding:9px 7px;font-size:13px}.logo{width:200px}.container,.tax-library .wrap{padding-inline:24px}}
 @media(max-width:980px){.nav-menu{display:none}.mobile-toggle{display:block}.nav-wrapper{min-height:70px}.logo{width:215px}.footer-top{grid-template-columns:1fr 1fr}.page-hero,.tax-library .hero{padding:3rem 0 2.4rem}}
 @media(max-width:600px){.container,.tax-library .wrap{padding-inline:19px}.logo{width:min(205px,calc(100vw - 115px))}.nav-wrapper{gap:10px}.footer-top{grid-template-columns:1fr;gap:20px}.footer{padding-top:30px}.page-hero,.tax-library .hero{padding:2.5rem 0 2rem}.page-hero p,.tax-library .hero p{font-size:1rem}.tax-library .library-menu ul{gap:3px}.tax-library .library-menu ul a{font-size:13px;padding:6px 8px}.section-header{margin-bottom:25px}.cta-contact{align-items:center}.service-content{padding:20px}}
+.footer-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1.15rem;margin:0 auto .85rem;padding:0;list-style:none}
+.footer-legal a{color:var(--ink);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:.15em}
+.footer-legal a:hover{color:var(--wine)}
